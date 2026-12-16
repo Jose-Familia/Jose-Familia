@@ -1,68 +1,88 @@
 # José René Familia
 
-**Software development · Cloud infrastructure · IT operations**
+**Software development / Cloud infrastructure / IT operations**
 
-Computer Systems Engineering student at UNAPEC and Network Analyst I. Based in Santo Domingo, Dominican Republic.
+Computer Systems Engineering student at Universidad APEC and Network Analyst I in Santo Domingo, Dominican Republic. Interested in backend development, infrastructure automation and reliable, cost-aware systems.
 
-My interests lie at the intersection of application development and infrastructure: building maintainable software, automating environments and understanding how systems behave in production.
+[Portfolio](https://josefamilia.vercel.app) · [CV](https://josefamilia.vercel.app/cv) · [LinkedIn](https://www.linkedin.com/in/jrfamilia/) · [Blog](https://josefamilia.vercel.app/blog)
 
-[Portfolio](https://josefamilia.vercel.app) &nbsp;·&nbsp; [Curriculum vitae](https://josefamilia.vercel.app/cv) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/jrfamilia/) &nbsp;·&nbsp; [Technical blog](https://josefamilia.vercel.app/blog)
+## Selected work
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Selected projects
+**[Infrastructure as Code Lab](https://github.com/Jose-Familia/IaC-project)**
 
-### [Infrastructure as Code Lab](https://github.com/Jose-Familia/IaC-project)
+Local Kubernetes lab for deploying a containerized Next.js application with declarative infrastructure.
 
-Reproducible local Kubernetes environment for a Next.js application. Terraform declares infrastructure resources; Docker packages the application, and Minikube provides the cluster.
+`Terraform` `Docker` `Minikube`
 
-`Terraform` · `Docker` · `Kubernetes` · `Next.js`
+[Architecture & setup](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance)
 
-[Source code and setup guide](https://github.com/Jose-Familia/IaC-project) · [Architecture and scope](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance)
+</td>
+<td width="50%" valign="top">
 
-### [IoT Attendance — AWS Architecture](https://github.com/Jose-Familia/Registro_IoT_)
+**[IoT Attendance Architecture](https://github.com/Jose-Familia/Registro_IoT_)**
 
-Academic architecture proposal for student attendance registration using connected devices, AWS and MongoDB. Includes architectural views and documentation of design decisions. **Design proposal, not a deployed system.**
+Academic design proposal for student attendance registration using connected devices and cloud services. Not deployed.
 
-`AWS` · `IoT` · `MongoDB` · `Solution design`
+`AWS` `IoT` `MongoDB`
 
-[Architecture document](https://github.com/Jose-Familia/Registro_IoT_/blob/main/Arquitectura_Registro_Estudiantil.md) · [Diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas)
+[Architecture diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas)
 
-### [Nexo TI](https://github.com/Jose-Familia/Nexo_TI)
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-Desktop application for incident and request management, with a knowledge base, SQLite persistence and automated reports and backups.
+**[Nexo TI](https://github.com/Jose-Familia/Nexo_TI)**
 
-`Python` · `Tkinter` · `SQLite` · `Automation`
+Desktop incident management application with a knowledge base, reporting and backup automation.
 
-[Repository](https://github.com/Jose-Familia/Nexo_TI) · [Technical architecture](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
+`Python` `SQLite` `Tkinter`
 
-### More work
+[Technical documentation](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
 
-| Project | Focus | Links |
-| :--- | :--- | :--- |
-| Personal portfolio | Astro, TypeScript, technical writing | [Site](https://josefamilia.vercel.app) · [Code](https://github.com/Jose-Familia/Portfolio2026-Astro) |
-| DigitalWave | Responsive frontend, interface design | [Demo](https://digitalwavee.netlify.app/) · [Code](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) |
+</td>
+<td valign="top">
 
-## Technical competencies
+**[Personal portfolio](https://github.com/Jose-Familia/Portfolio2026-Astro)**
 
-| Area | Technologies & tools |
+Professional website for technical projects, engineering articles and curriculum vitae.
+
+`Astro` `TypeScript` `Keystatic`
+
+[Visit website](https://josefamilia.vercel.app)
+
+</td>
+</tr>
+</table>
+
+Additional work: [DigitalWave — responsive creative agency website](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [Live demo](https://digitalwavee.netlify.app/)
+
+## Technical focus
+
+| Area | Technologies |
 | :--- | :--- |
-| Application development | TypeScript, JavaScript, Python, Node.js, React, Next.js |
-| Data & persistence | SQL, PostgreSQL, MongoDB, Redis |
-| Infrastructure & delivery | AWS, Linux, Docker, Kubernetes, Terraform, Git, GitHub Actions |
-| IT operations & observability | Application monitoring, Dynatrace, Splunk |
+| Software | TypeScript, JavaScript, Python, Node.js, React, Next.js |
+| Infrastructure | AWS, Linux, Docker, Kubernetes, Terraform |
+| Data | SQL, PostgreSQL, MongoDB, Redis |
+| Operations | Git, GitHub Actions, Dynatrace, Splunk |
 
-Currently deepening my knowledge of AWS architecture, backend engineering, infrastructure as code and cost-aware system design.
+Currently studying AWS architecture, backend engineering and infrastructure as code.
 
 ## Education & credentials
 
-**Computer Systems Engineering** — Universidad APEC (UNAPEC) · In progress
+**Computer Systems Engineering** · Universidad APEC (in progress)
 
-- **Full Stack Developer Certification Associate** — Certiplus, 2026
-- **SQL Associate** — DataCamp, 2026
-- **Desarrollo Web Full Stack – Nivel Intermedio** — INDOTEL, 2026
+| Credential | Issuer |
+| :--- | :--- |
+| Full Stack Developer Certification Associate | Certiplus · 2026 |
+| SQL Associate | DataCamp · 2026 |
+| Desarrollo Web Full Stack – Nivel Intermedio | INDOTEL · 2026 |
 
-[Full curriculum vitae and additional training](https://josefamilia.vercel.app/cv)
+[Complete education and training record](https://josefamilia.vercel.app/cv)
 
 ## Engineering notes
 
@@ -74,21 +94,19 @@ Currently deepening my knowledge of AWS architecture, backend engineering, infra
 
 [All articles](https://josefamilia.vercel.app/blog)
 
----
+## Beyond the code
+
+[Development activity and public service monitoring](ENGINEERING-DASHBOARD.md) · GitHub, WakaTime and automated HTTP checks.
 
 <details>
-<summary><b>Development activity &amp; soundtrack</b></summary>
+<summary>Weekly coding activity &amp; Spotify</summary>
 
-<p>
-  <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime.svg" width="540" alt="WakaTime coding activity"/></a>
-</p>
-
-[Engineering dashboard](ENGINEERING-DASHBOARD.md) — GitHub contributions, code analytics and service checks.
+<img src="./assets/wakatime.svg" width="460" alt="Weekly coding activity"/>
 
 <!-- spotify-card:start -->
 <a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-684fb54bca739893.svg" width="460" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
 <!-- spotify-card:end -->
 
-<sub>Spotify playback is a periodic snapshot.</sub>
+<sub>Periodically refreshed snapshots.</sub>
 
 </details>
