@@ -2,9 +2,9 @@
 
 <p>
   <a href="https://josefamilia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-D71920?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Curriculum%20vitae-000000?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="CV"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Curriculum%20vitae-D71920?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="CV"/></a>
   <a href="https://www.linkedin.com/in/jrfamilia/"><img src="https://img.shields.io/badge/LinkedIn-D71920?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-000000?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Blog"/></a>
+  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-D71920?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Blog"/></a>
 </p>
 
 Computer Systems Engineering student at Universidad APEC and Network Analyst I. I am interested in developing maintainable applications, automating infrastructure and understanding how systems behave in production.
@@ -20,9 +20,9 @@ Computer Systems Engineering student at Universidad APEC and Network Analyst I. 
   <a href="https://github.com/Jose-Familia/Portfolio2026-Astro"><img src="./assets/featured-portfolio.svg" width="49%" alt="Personal portfolio: Astro, TypeScript and Keystatic"/></a>
 </p>
 
-[Architecture & setup — IaC](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance) · [IoT diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas) · [Nexo technical docs](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
+[![Architecture & setup — IaC](./assets/link-iac-architecture.svg)](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance) · [![IoT diagrams](./assets/link-iot-diagrams.svg)](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas) · [![Nexo technical docs](./assets/link-nexo-docs.svg)](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
 
-Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [Live demo](https://digitalwavee.netlify.app/)
+Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [![Live demo](./assets/link-demo.svg)](https://digitalwavee.netlify.app/)
 
 ## Technical toolkit
 
@@ -45,17 +45,17 @@ Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creat
 | SQL Associate | <img src="https://img.shields.io/badge/DataCamp-D71920?style=flat-square" alt="DataCamp"/> · 2026 |
 | Desarrollo Web Full Stack – Nivel Intermedio | <img src="https://img.shields.io/badge/INDOTEL-D71920?style=flat-square" alt="INDOTEL"/> · 2026 |
 
-[Full education and training record](https://josefamilia.vercel.app/cv)
+[![Full education and training record](./assets/link-education.svg)](https://josefamilia.vercel.app/cv)
 
 ## Engineering notes
 
 <!-- blog:start -->
-- [AWS SQS: pensar en reintentos antes de añadir una cola](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
-- [Kubernetes: diseñar startup, readiness y liveness con intención](https://josefamilia.vercel.app/blog/kubernetes-probes-diseno-de-aplicaciones)
-- [Docker para una API Node: separar compilación y ejecución](https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa)
+- [![AWS SQS: pensar en reintentos antes de añadir una cola](./assets/link-article-1.svg)](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
+- [![Kubernetes: diseñar startup, readiness y liveness con intención](./assets/link-article-2.svg)](https://josefamilia.vercel.app/blog/kubernetes-probes-diseno-de-aplicaciones)
+- [![Docker para una API Node: separar compilación y ejecución](./assets/link-article-3.svg)](https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa)
 <!-- blog:end -->
 
-[Explore all articles](https://josefamilia.vercel.app/blog)
+[![Explore all articles](./assets/link-articles.svg)](https://josefamilia.vercel.app/blog)
 
 ## Activity
 
@@ -68,7 +68,7 @@ Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creat
 <!-- spotify-card:end -->
 </p>
 
-[Detailed engineering dashboard](ENGINEERING-DASHBOARD.md) — language analytics, coding history and public service checks.
+[![Detailed engineering dashboard](./assets/link-dashboard.svg)](ENGINEERING-DASHBOARD.md) — language analytics, coding history and public service checks.
 
 <sub>Activity and playback are periodic snapshots, not live measurements.</sub>
 
