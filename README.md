@@ -1,27 +1,105 @@
-<img src="./assets/header.svg" width="100%" alt="José Familia — Software development, cloud and automation" />
+<img src="./assets/header.svg" width="100%" alt="José Familia — Software development, cloud and automation"/>
 
-### `01` / about
+<p align="center">
+  <a href="https://josefamilia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=79c0ff" alt="Portfolio"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/CV-111827?style=flat-square&logo=readme&logoColor=79c0ff" alt="CV"/></a>
+  <a href="https://www.linkedin.com/in/jrfamilia/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=flat-square&logo=linkedin&logoColor=79c0ff" alt="LinkedIn"/></a>
+  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-111827?style=flat-square&logo=astro&logoColor=2dd4bf" alt="Engineering notes"/></a>
+</p>
 
-<img src="./assets/about.svg" width="100%" alt="Now: Cloud architecture and software development. Work: Network Analyst I. Education: Computer Systems Engineering at UNAPEC. Focus: backend, infrastructure and automation." />
+### `01` / identity
+
+<img src="./assets/about.svg" width="100%" alt="Network Analyst I, Computer Systems Engineering student at UNAPEC. Focus: software, cloud, infrastructure and automation."/>
+
+I like building applications, exploring the infrastructure behind them and understanding how to make systems reliable, maintainable and cost-aware.
 
 ### `02` / toolkit
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,go,java,nodejs,nestjs,react,nextjs,astro&theme=dark&perline=10" alt="JavaScript, TypeScript, Python, Go, Java, Node.js, NestJS, React, Next.js, Astro" width="78%"/>
+**Languages & application development**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,go,java,nodejs,nestjs,react,nextjs,astro&theme=dark&perline=10" width="78%" alt="JavaScript, TypeScript, Python, Go, Java, Node.js, NestJS, React, Next.js and Astro"/>
+
+**Cloud, infrastructure & data**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,postgres,mongodb,redis,linux,git&theme=dark&perline=10" width="78%" alt="AWS, Docker, Kubernetes, Terraform, Jenkins, PostgreSQL, MongoDB, Redis, Linux and Git"/>
+
+<sub>Tools I use or am currently exploring · Observability: Dynatrace & Splunk.</sub>
+
+### `03` / selected work
+
+<p align="center">
+  <a href="https://github.com/Jose-Familia/IaC-project"><img src="./assets/project-iac.svg" width="49%" alt="IaC-project — local Kubernetes infrastructure lab"/></a>
+  <a href="https://github.com/Jose-Familia/Registro_IoT_"><img src="./assets/project-iot.svg" width="49%" alt="Registro IoT — proposed AWS architecture"/></a>
 </p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,postgres,mongodb,redis,linux,git&theme=dark&perline=10" alt="AWS, Docker, Kubernetes, Terraform, Jenkins, PostgreSQL, MongoDB, Redis, Linux, Git" width="78%"/>
+<p align="center">
+  <a href="https://github.com/Jose-Familia/Portfolio2026-Astro"><img src="./assets/project-portfolio.svg" width="49%" alt="Portfolio2026-Astro — personal website"/></a>
+  <a href="https://github.com/Jose-Familia/DigitalWave-Creative-Agency"><img src="./assets/project-digitalwave.svg" width="49%" alt="DigitalWave — frontend development"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Jose-Familia/Nexo_TI"><img src="./assets/project-nexo.svg" width="49%" alt="Nexo TI — ticket management and automation"/></a>
 </p>
 
-### `03` / contributions
+<sub>Live demos: <a href="https://josefamilia.vercel.app">Portfolio</a> · <a href="https://digitalwavee.netlify.app/">DigitalWave</a> · Repository metrics refreshed periodically; CI refers to the most recent available workflow.</sub>
 
-<img src="./assets/github.svg" width="100%" alt="GitHub contribution statistics and heatmap"/>
+<details>
+<summary><b>Architecture & technical documentation</b></summary>
 
-### `04` / coding activity
+**Infrastructure as code:** [Next.js on Minikube with Terraform](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance) — implemented local lab, not a production cloud deployment.
 
-<img src="./assets/wakatime.svg" width="100%" alt="WakaTime coding activity"/>
+**AWS + IoT:** [Architecture document](https://github.com/Jose-Familia/Registro_IoT_/blob/main/Arquitectura_Registro_Estudiantil.md) · [Six architecture diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas) — academic design proposal, not deployed.
 
-### `05` / soundtrack
+**IT operations:** [Nexo TI architecture](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md).
+
+</details>
+
+### `04` / engineering activity
+
+<img src="./assets/github.svg" width="100%" alt="Public contribution statistics and heatmap"/>
+<img src="./assets/languages.svg" width="100%" alt="Language distribution by source bytes in selected public repositories"/>
+<details>
+<summary>Contribution snake animation</summary>
+
+<img src="./assets/snake.svg" width="100%" alt="Animated traversal of real GitHub contributions"/>
+
+</details>
+
+### `05` / coding analytics
+
+<img src="./assets/wakatime.svg" width="100%" alt="WakaTime coding activity over the last seven days"/>
+<img src="./assets/coding-analytics.svg" width="100%" alt="Daily coding time, 30-day total and top editor"/>
+
+### `06` / infrastructure status
+
+<img src="./assets/status.svg" width="100%" alt="Sampled HTTP availability, latency and integration status"/>
+
+<sub>Periodic observations, not continuous availability or an SLA. <a href="https://github.com/Jose-Familia/Jose-Familia/actions">Workflow history</a></sub>
+
+### `07` / learning & credentials
+
+**Earned credentials** · [Full CV and training record](https://josefamilia.vercel.app/cv)
+
+- **Full Stack Developer Certification Associate** — Certiplus · Nov 2026
+- **SQL Associate** — DataCamp · Feb 2026
+- **Desarrollo Web Full Stack - Nivel Intermedio** — INDOTEL · Jan 2026
+- **Desarrollo Front-End** — Alura Latam · Oct 2023
+- **Responsive Web Design** — freeCodeCamp · Mar 2023
+
+**Learning roadmap** · study goals, not claimed certifications
+
+```text
+AWS           Solutions architecture / developer
+Infrastructure Terraform / Kubernetes / CI/CD
+Backend       APIs / SQL / testing
+Operations    Observability / reliability / FinOps
+```
+
+### `08` / engineering notes
+
+<!-- blog:start -->
+[Read engineering notes on my portfolio](https://josefamilia.vercel.app/blog).
+<!-- blog:end -->
+
+### `09` / soundtrack
 
 <!-- spotify-card:start -->
 <a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN"><img src="./assets/spotify-d1b8a5450f41cc68.svg" width="100%" alt="Spotify: Take Me Out — Franz Ferdinand"/></a>
@@ -29,19 +107,12 @@
 <sub>Last played: <a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN">Take Me Out — Franz Ferdinand</a></sub>
 <!-- spotify-card:end -->
 
+<!-- music-insights:start -->
+<sub>Recently played · listening history refreshes with the dashboard.</sub>
+<!-- music-insights:end -->
 
+<sub>Playback is a periodic snapshot, not a live stream.</sub>
 
-### `06` / selected work
+---
 
-<p align="center">
-  <a href="https://github.com/Jose-Familia/IaC-project"><img src="./assets/project-iac.svg" width="49%" alt="IaC-project — infrastructure as code"/></a>
-  <a href="https://github.com/Jose-Familia/Registro_IoT_"><img src="./assets/project-iot.svg" width="49%" alt="Registro IoT — cloud architecture"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Jose-Familia/Portfolio2026-Astro"><img src="./assets/project-portfolio.svg" width="49%" alt="Portfolio2026-Astro — personal website"/></a>
-  <a href="https://github.com/Jose-Familia/DigitalWave-Creative-Agency"><img src="./assets/project-digitalwave.svg" width="49%" alt="DigitalWave — frontend development"/></a>
-</p>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=58a6ff)](https://josefamilia.vercel.app/) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=58a6ff)](https://github.com/Jose-Familia)
-
-<sub>Always learning. Always building. &nbsp; / &nbsp; EOF ■</sub>
+<p align="center"><sub>José René Familia · Dominican Republic · Always learning. Always building.</sub></p>
