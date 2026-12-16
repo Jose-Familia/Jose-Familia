@@ -104,13 +104,19 @@ Operations    Observability / reliability / FinOps
 ### `09` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN"><img src="./assets/spotify-d1b8a5450f41cc68.svg" width="100%" alt="Spotify: Take Me Out — Franz Ferdinand"/></a>
+<a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="https://i.scdn.co/image/ab67616d00001e0281fd010b98a543921798348b" width="15%" alt="Album artwork"/></a> <a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-684fb54bca739893.svg" width="83%" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
 
-<sub>Last played: <a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN">Take Me Out — Franz Ferdinand</a></sub>
+<sub>Last played: <a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI">La Travesia — Juan Luis Guerra 4.40</a></sub>
 <!-- spotify-card:end -->
 
 <!-- music-insights:start -->
-<sub>Recently played · listening history refreshes with the dashboard.</sub>
+<details><summary>More from Spotify · recent tracks &amp; top artists</summary>
+<br/>
+<b>Recently played</b>
+<ul><li><a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI">La Travesia — Juan Luis Guerra 4.40</a></li><li><a href="https://open.spotify.com/track/14QaXYIK3K3QPtezqxRRPN">PIToRRO DE COCO — Bad Bunny</a></li><li><a href="https://open.spotify.com/track/7CMj1OOS1ho4CPEQTFKzcN">QLOO* — Young Cister, Kreamly</a></li></ul>
+<p><sub>Top artists require the additional user-top-read permission.</sub></p>
+<p><a href="https://open.spotify.com/">Open Spotify</a></p>
+</details>
 <!-- music-insights:end -->
 
 <sub>Playback is a periodic snapshot, not a live stream.</sub>
