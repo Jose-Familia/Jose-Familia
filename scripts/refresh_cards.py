@@ -17,7 +17,7 @@ def esc(s):
 def card(path, title, lines, color):
     height = 54 + 25 * len(lines)
     rows = ''.join(f'<text x="20" y="{52+i*25}" font-family="monospace" font-size="13" fill="#c9d1d9">{esc(line)}</text>' for i,line in enumerate(lines))
-    Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#101419"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
+    Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#000000"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
 
 def spotify_insights(headers):
     import re
@@ -137,7 +137,7 @@ def render_portrait():
     with urllib.request.urlopen('https://avatars.githubusercontent.com/u/128924389?v=4&s=256', timeout=25) as res:
         img = Image.open(BytesIO(res.read())).convert('L')
     img = ImageOps.autocontrast(ImageOps.fit(img, (47, 42)))
-    palette = ['#0b1422','#102746','#174473','#2465a3','#388ad0','#69b4ff','#b3d8ff']
+    palette = ['#120000','#340000','#630707','#a21414','#dc2828','#ff6262','#ffd1d1']
     pixels = []
     for y in range(42):
         for x in range(47):
@@ -160,19 +160,19 @@ def github_card():
     user = result['data']['user']
     coll = user['contributionsCollection']
     calendar = coll['contributionCalendar']
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232"><style>.fg{fill:#57606a}.muted{fill:#656d76}@media(prefers-color-scheme:dark){.fg{fill:#c9d1d9}.muted{fill:#8b949e}}</style><g font-family="monospace">']
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="760" height="232" viewBox="0 0 760 232"><style>.fg{fill:#f5f5f5}.muted{fill:#ababab}</style><rect x=".5" y=".5" width="759" height="231" rx="8" fill="#000000" stroke="#492020"/><g font-family="monospace">']
     items = [('COMMITS',coll['totalCommitContributions']),('PULL REQUESTS',coll['totalPullRequestContributions']),('ISSUES',coll['totalIssueContributions']),('REVIEWS',coll['totalPullRequestReviewContributions']),('PUBLIC REPOS',user['repositories']['totalCount'])]
     maximum = max(1,*[v for _,v in items])
     for i,(label,v) in enumerate(items):
         x=12+i*150
-        parts.append(f'<text x="{x}" y="20" class="muted" font-size="10">{label}</text><text x="{x}" y="45" fill="#58a6ff" font-size="23" font-weight="bold">{v}</text>')
-        parts.append(f'<rect x="{x}" y="56" width="132" height="4" rx="2" fill="#233348"/><rect x="{x}" y="56" width="{132*v/maximum:.1f}" height="4" rx="2" fill="#58a6ff"/>')
-    parts.append(f'<text x="12" y="90" fill="#58a6ff" font-size="13" font-weight="bold">CONTRIBUTIONS / {calendar["totalContributions"]} in the last year</text>')
-    colors={'NONE':'#263548','FIRST_QUARTILE':'#163c66','SECOND_QUARTILE':'#245f99','THIRD_QUARTILE':'#378ad5','FOURTH_QUARTILE':'#79bcff'}
+        parts.append(f'<text x="{x}" y="20" class="muted" font-size="10">{label}</text><text x="{x}" y="45" fill="#ff4545" font-size="23" font-weight="bold">{v}</text>')
+        parts.append(f'<rect x="{x}" y="56" width="132" height="4" rx="2" fill="#352020"/><rect x="{x}" y="56" width="{132*v/maximum:.1f}" height="4" rx="2" fill="#ff4545"/>')
+    parts.append(f'<text x="12" y="90" fill="#ff4545" font-size="13" font-weight="bold">CONTRIBUTIONS / {calendar["totalContributions"]} in the last year</text>')
+    colors={'NONE':'#272727','FIRST_QUARTILE':'#500909','SECOND_QUARTILE':'#991414','THIRD_QUARTILE':'#e02727','FOURTH_QUARTILE':'#ff6464'}
     for i,week in enumerate(calendar['weeks'][-53:]):
         for day in week['contributionDays']:
             x,y=12+i*14,105+day['weekday']*14
-            parts.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="1" fill="{colors.get(day["contributionLevel"],"#263548")}"><title>{day["date"]}: {day["contributionCount"]}</title></rect>')
+            parts.append(f'<rect x="{x}" y="{y}" width="11" height="11" rx="1" fill="{colors.get(day["contributionLevel"],"#272727")}"><title>{day["date"]}: {day["contributionCount"]}</title></rect>')
     parts.append('<text x="12" y="220" class="muted" font-size="10">Public GitHub activity · rolling 12 months</text></g></svg>')
     Path('assets/github.svg').write_text(''.join(parts),encoding='utf-8')
 
