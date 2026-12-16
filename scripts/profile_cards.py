@@ -6,9 +6,9 @@ import hashlib
 from urllib.parse import urlsplit
 from datetime import datetime, timezone
 
-BLUE = "#58a6ff"
-MUTED = "#8b949e"
-WHITE = "#e6edf3"
+BLUE = "#75aaff"
+MUTED = "#a4b4ce"
+WHITE = "#f4f7ff"
 
 def txt(x, y, value, size=13, color=WHITE, weight=400, extra=""):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" font-weight="{weight}" {extra}>{escape(str(value))}</text>'
@@ -17,11 +17,42 @@ def rect(x, y, w, h, color, radius=4):
     return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="{color}"/>'
 
 def svg(path, height, body):
-    source = f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}"><rect x=".5" y=".5" width="759" height="{height-1}" rx="10" fill="#0d1117" stroke="#25364a"/><g font-family="Arial, Helvetica, sans-serif">{body}</g></svg>'
+    source = f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}"><rect x=".5" y=".5" width="759" height="{height-1}" rx="10" fill="#0a1020" stroke="#294373"/><g font-family="Arial, Helvetica, sans-serif">{body}</g></svg>'
     Path(path).write_text(source, encoding="utf-8")
     return source
 
+def compact_svg(path, body):
+    source = f'<svg xmlns="http://www.w3.org/2000/svg" width="370" height="116" viewBox="0 0 370 116"><rect x=".5" y=".5" width="369" height="115" rx="8" fill="#0a1020" stroke="#294373"/><path d="M10 1h64" stroke="#3478ff" stroke-width="2"/><g font-family="Arial, Helvetica, sans-serif">{body}</g></svg>'
+    Path(path).write_text(source, encoding="utf-8")
+
+def compact_waka(data):
+    total = data.get("human_readable_total") or "Unavailable"
+    average = data.get("human_readable_daily_average") or "Unavailable"
+    body = txt(16, 24, "CODING / WAKATIME", 10, BLUE, 700, 'letter-spacing="1"')
+    body += txt(354, 24, "LAST 7 DAYS", 10, MUTED, 600, 'text-anchor="end"')
+    body += txt(16, 65, total, 25 if len(total)<12 else 17, WHITE, 700)
+    body += txt(16, 85, "Total coding time", 12, MUTED)
+    body += txt(354, 65, average, 18 if len(average)<12 else 14, WHITE, 600, 'text-anchor="end"')
+    body += txt(354, 85, "Daily average", 11, MUTED, 400, 'text-anchor="end"')
+    compact_svg("assets/wakatime-compact.svg", body)
+
+def compact_spotify_body(track, played_at=None, now_playing=False):
+    def short(value, limit):
+        value = str(value or "")
+        return value if len(value) <= limit else value[:limit-1] + "…"
+    name = short(track.get("name") or "Unknown track", 28)
+    artists = short(", ".join(a.get("name","") for a in track.get("artists", [])), 38)
+    body = txt(16,24,"SOUNDTRACK / SPOTIFY",10,BLUE,700,'letter-spacing="1"')
+    body += txt(354,24,"PLAYING AT CHECK" if now_playing else "LAST PLAYED",10,"#1ed760" if now_playing else MUTED,600,'text-anchor="end"')
+    body += '<circle cx="42" cy="68" r="22" fill="#13264b" stroke="#3478ff"/><circle cx="42" cy="68" r="15" fill="none" stroke="#294373"/><circle cx="42" cy="68" r="6" fill="#75aaff"/><circle cx="42" cy="68" r="2" fill="#0a1020"/>'
+    body += txt(77,61,name,17,WHITE,700)
+    body += txt(77,80,artists,12,MUTED)
+    if played_at:
+        body += txt(354,102,str(played_at)[:16].replace("T"," ")+" UTC",9,MUTED,400,'text-anchor="end"')
+    return body
+
 def waka_card(data):
+    compact_waka(data)
     langs = data.get("languages") or []
     top = langs[:5]
     height = 145 + max(len(top), 1)*30 + 16
@@ -32,7 +63,7 @@ def waka_card(data):
     body += txt(24, 92, data.get("human_readable_total") or "Unavailable", 27, WHITE, 700)
     body += txt(380, 62, "DAILY AVERAGE", 11, MUTED, 700)
     body += txt(380, 92, data.get("human_readable_daily_average") or "Unavailable", 24, WHITE, 700)
-    body += rect(24, 112, 712, 1, "#25364a", 0)
+    body += rect(24, 112, 712, 1, "#294373", 0)
     body += txt(24, 134, "LANGUAGE BREAKDOWN", 11, MUTED, 700)
     if not top:
         body += txt(24, 162, "No coding activity recorded during this period.", 14, WHITE)
@@ -56,13 +87,13 @@ def spotify_card(track=None, played_at=None, now_playing=False):
             cover = candidate
             if image.get('width', 640) <= 300:
                 break
-    body = rect(20, 20, 110, 110, "#142238", 8)
-    body += '<circle cx="75" cy="75" r="37" fill="#0d1117" stroke="#294665"/><circle cx="75" cy="75" r="27" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="18" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="8" fill="#58a6ff"/><circle cx="75" cy="75" r="2.5" fill="#0d1117"/>'
-    body += '<circle cx="155" cy="29" r="9" fill="#1ed760"/><g stroke="#0d1117" fill="none" stroke-linecap="round"><path d="M149 27q6-2 12 1" stroke-width="1.5"/><path d="M150 30q5-1.5 10 1" stroke-width="1.2"/><path d="M151 33q4-1 8 0" stroke-width="1"/></g>'
+    body = rect(20, 20, 110, 110, "#13264b", 8)
+    body += '<circle cx="75" cy="75" r="37" fill="#0a1020" stroke="#294665"/><circle cx="75" cy="75" r="27" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="18" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="8" fill="#75aaff"/><circle cx="75" cy="75" r="2.5" fill="#0a1020"/>'
+    body += '<circle cx="155" cy="29" r="9" fill="#1ed760"/><g stroke="#0a1020" fill="none" stroke-linecap="round"><path d="M149 27q6-2 12 1" stroke-width="1.5"/><path d="M150 30q5-1.5 10 1" stroke-width="1.2"/><path d="M151 33q4-1 8 0" stroke-width="1"/></g>'
     body += txt(170, 33, "Spotify", 14, "#1ed760", 700)
     if now_playing:
         for i, height in enumerate((10, 22, 15, 30, 13)):
-            body += f'<rect x="{45+i*12}" y="{100-height/2}" width="5" height="{height}" rx="2" fill="#58a6ff"><animate attributeName="opacity" values=".35;1;.35" dur="{0.7+i*.13}s" repeatCount="indefinite"/></rect>'
+            body += f'<rect x="{45+i*12}" y="{100-height/2}" width="5" height="{height}" rx="2" fill="#75aaff"><animate attributeName="opacity" values=".35;1;.35" dur="{0.7+i*.13}s" repeatCount="indefinite"/></rect>'
     body += txt(736, 33, label, 11, status_color, 700, 'text-anchor="end"')
     if track:
         name = str(track.get("name") or "Unknown track")
@@ -82,12 +113,13 @@ def spotify_card(track=None, played_at=None, now_playing=False):
             readme = Path("README.md")
             source = readme.read_text(encoding="utf-8")
             alt = escape(f"Spotify: {name} — {artists}", quote=True)
-            version = hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
+            compact = compact_spotify_body(track, played_at, now_playing)
+            version = hashlib.sha256(("cobalt-v1"+compact).encode("utf-8")).hexdigest()[:16]
             image_url = "./assets/spotify-" + version + ".svg"
-            svg(image_url, 150, body)
+            compact_svg(image_url, compact)
             previous = re.search(r'\.\/assets\/spotify-[a-f0-9]{16}\.svg', source)
             previous_path = Path(previous.group(0)).name if previous else ""
-            replacement = f'<a href="{url}"><img src="{image_url}" width="460" alt="{alt}"/></a>'
+            replacement = f'<a href="{url}"><img src="{image_url}" width="49%" alt="{alt}"/></a>'
             source = re.sub(r'<!-- spotify-card:start -->.*?<!-- spotify-card:end -->', lambda m: '<!-- spotify-card:start -->\n'+replacement+'\n<!-- spotify-card:end -->', source, flags=re.S)
             readme.write_text(source, encoding="utf-8")
             # Keep current and previous assets for clients with an older cached README.
