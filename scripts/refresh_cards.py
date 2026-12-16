@@ -1,9 +1,12 @@
-import os, json, base64, urllib.request, urllib.parse, html
+import os, json, base64, urllib.request, urllib.parse, urllib.error, html
+from datetime import datetime, timezone
 from pathlib import Path
 from profile_cards import waka_card, spotify_card
 
 def request(url, headers, data=None):
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers, data=data), timeout=30) as res:
+        if res.status == 204:
+            return None
         return json.load(res)
 
 def esc(s):
@@ -35,13 +38,25 @@ refresh = os.getenv('SPOTIFY_REFRESH_TOKEN')
 if client and secret and refresh:
     try:
         token = request('https://accounts.spotify.com/api/token', {'Authorization':'Basic '+base64.b64encode((client+':'+secret).encode()).decode(),'Content-Type':'application/x-www-form-urlencoded'},urllib.parse.urlencode({'grant_type':'refresh_token','refresh_token':refresh}).encode())['access_token']
-        items = request('https://api.spotify.com/v1/me/player/recently-played?limit=1', {'Authorization':'Bearer '+token})['items']
-        if items:
-            track = items[0]['track']
-            spotify_card(track, items[0].get('played_at'))
-            print('Spotify: latest played track rendered successfully.')
+        headers = {'Authorization': 'Bearer ' + token}
+        current = None
+        try:
+            current = request('https://api.spotify.com/v1/me/player/currently-playing', headers)
+        except urllib.error.HTTPError as e:
+            if e.code != 403:
+                raise
+            print('::warning::Current playback unavailable (403). Check user-read-currently-playing on the refresh token. Using recent history instead.')
+        track = current.get('item') if current and current.get('is_playing') else None
+        if track and track.get('type') == 'track' and not track.get('is_local') and track.get('external_urls', {}).get('spotify'):
+            spotify_card(track, datetime.now(timezone.utc).isoformat(), now_playing=True)
+            print('Spotify: current playback rendered successfully.')
         else:
-            print('::notice::Spotify returned no recently played tracks; preserving previous card.')
+            items = request('https://api.spotify.com/v1/me/player/recently-played?limit=1', headers)['items']
+            if items:
+                spotify_card(items[0]['track'], items[0].get('played_at'))
+                print('Spotify: latest played track rendered successfully.')
+            else:
+                print('::notice::Spotify returned no recently played tracks; preserving previous card.')
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         spotify_failed = True
