@@ -16,14 +16,14 @@ def card(path, title, lines, color):
 key = os.getenv('WAKATIME_API_KEY')
 if key:
     try:
-        data = request('https://wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Basic '+base64.b64encode(key.encode()).decode()})['data']
+        data = request('https://api.wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Bearer '+key})['data']
         lines = ['Last 7 days  /  '+data.get('human_readable_total','Unavailable')]
         for lang in data.get('languages',[])[:5]:
             n = round(lang.get('percent',0)/5)
             lines.append(f"{lang['name'][:18]:18} {'█'*n}{'░'*(20-n)}  {lang.get('text','')}")
         card('assets/wakatime.svg','WAKATIME / CODING ACTIVITY',lines,'#58a6ff')
     except Exception as e:
-        print('WakaTime update failed:', type(e).__name__)
+        print('WakaTime update failed:', type(e).__name__, getattr(e, 'code', ''))
         waka_failed = True
 client = os.getenv('SPOTIFY_CLIENT_ID')
 secret = os.getenv('SPOTIFY_CLIENT_SECRET')
@@ -36,7 +36,7 @@ if client and secret and refresh:
             track = items[0]['track']
             card('assets/spotify.svg','SPOTIFY / LAST PLAYED',[track['name'][:80], ', '.join(a['name'] for a in track['artists'])[:80]],'#58a6ff')
     except Exception as e:
-        print('Spotify update failed:', type(e).__name__)
+        print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         spotify_failed = True
 
 # Render the portrait and real public GitHub contribution data.
