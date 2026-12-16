@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/refresh-cards.yml'
       - 'scripts/refresh_cards.py'
+      - 'scripts/profile_cards.py'
   schedule:
     - cron: '17 */6 * * *'
 permissions:
@@ -36,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/header.svg assets/github.svg assets/wakatime.svg assets/spotify.svg
+          git add assets/header.svg assets/github.svg assets/wakatime.svg assets/spotify.svg README.md
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile cards"
             for attempt in 1 2 3; do
