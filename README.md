@@ -24,7 +24,7 @@
 ### `05` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3LdpJLn1Xit2ja1yZgswQ4"><img src="https://raw.githubusercontent.com/Jose-Familia/Jose-Familia/main/assets/spotify.svg?v=9754a8251eb3669f" width="100%" alt="Spotify: CAMMINO PER MOSCOVA — Pucho, Mia"/></a>
+<a href="https://open.spotify.com/track/3LdpJLn1Xit2ja1yZgswQ4"><img src="https://raw.githubusercontent.com/Jose-Familia/Jose-Familia/main/assets/spotify.svg?v=343e47917be0a383" width="100%" alt="Spotify: CAMMINO PER MOSCOVA — Pucho, Mia"/></a>
 <!-- spotify-card:end -->
 
 
