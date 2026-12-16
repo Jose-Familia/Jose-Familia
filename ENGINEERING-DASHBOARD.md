@@ -1,6 +1,6 @@
 # Engineering activity
 
-[Back to profile](README.md) · [Portfolio](https://josefamilia.vercel.app) · [Workflow history](https://github.com/Jose-Familia/Jose-Familia/actions)
+[![Back to profile](./assets/link-back.svg)](README.md) · [![Portfolio](./assets/link-portfolio.svg)](https://josefamilia.vercel.app) · [![Workflow history](./assets/link-workflow.svg)](https://github.com/Jose-Familia/Jose-Familia/actions)
 
 This page contains the automatically generated metrics behind my profile. It is separate from the professional introduction so the main README stays focused on projects, skills and credentials.
 
@@ -33,4 +33,4 @@ These are sampled observations, not continuous uptime measurements or a service-
 
 The profile workflow uses public GitHub repository data, WakaTime summaries, Spotify's read-only playback APIs and HTTP checks. Python generates SVG assets, and GitHub Actions publishes the resulting files. Credentials stay in repository secrets.
 
-[Source code](scripts/) · [Workflow configuration](.github/workflows/refresh-cards.yml)
+[![Source code](./assets/link-source.svg)](scripts/) · [![Workflow configuration](./assets/link-config.svg)](.github/workflows/refresh-cards.yml)
