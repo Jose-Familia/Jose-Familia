@@ -24,9 +24,9 @@
 ### `05` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF"><img src="./assets/spotify-35a13b3560f3aad2.svg" width="100%" alt="Spotify: NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy"/></a>
+<a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN"><img src="./assets/spotify-d1b8a5450f41cc68.svg" width="100%" alt="Spotify: Take Me Out — Franz Ferdinand"/></a>
 
-<sub>Last played: <a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF">NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy</a></sub>
+<sub>Last played: <a href="https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN">Take Me Out — Franz Ferdinand</a></sub>
 <!-- spotify-card:end -->
 
 
