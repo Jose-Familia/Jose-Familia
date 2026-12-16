@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape
 import re
+import hashlib
 from urllib.parse import urlsplit
 
 BLUE = "#58a6ff"
@@ -64,7 +65,9 @@ def spotify_card(track=None):
             readme = Path("README.md")
             source = readme.read_text(encoding="utf-8")
             alt = escape(f"Spotify: {name} — {artists}", quote=True)
-            replacement = f'<a href="{url}"><img src="./assets/spotify.svg" width="100%" alt="{alt}"/></a>'
+            version = hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
+            image_url = "https://raw.githubusercontent.com/Jose-Familia/Jose-Familia/main/assets/spotify.svg?v=" + version
+            replacement = f'<a href="{url}"><img src="{image_url}" width="100%" alt="{alt}"/></a>'
             source = re.sub(r'<!-- spotify-card:start -->.*?<!-- spotify-card:end -->', lambda m: '<!-- spotify-card:start -->\n'+replacement+'\n<!-- spotify-card:end -->', source, flags=re.S)
             readme.write_text(source, encoding="utf-8")
     else:
