@@ -19,6 +19,42 @@ def card(path, title, lines, color):
     rows = ''.join(f'<text x="20" y="{52+i*25}" font-family="monospace" font-size="13" fill="#c9d1d9">{esc(line)}</text>' for i,line in enumerate(lines))
     Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#101419"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
 
+def spotify_insights(headers):
+    import re
+    def link(item, title):
+        url = item.get('external_urls', {}).get('spotify', '')
+        if not re.fullmatch(r'https://open\.spotify\.com/(?:track|artist)/[A-Za-z0-9]+', url):
+            return html.escape(title)
+        return f'<a href="{url}">{html.escape(title)}</a>'
+    items = request('https://api.spotify.com/v1/me/player/recently-played?limit=10', headers).get('items', [])
+    tracks = []
+    seen = set()
+    for row in items:
+        track = row.get('track') or {}
+        if not track.get('id') or track['id'] in seen:
+            continue
+        seen.add(track['id'])
+        artists = ', '.join(a.get('name','') for a in track.get('artists',[]))
+        tracks.append(link(track, str(track.get('name','Unknown track'))+' — '+artists))
+        if len(tracks) == 3:
+            break
+    parts = ['<details><summary>More from Spotify · recent tracks &amp; top artists</summary>', '<br/>', '<b>Recently played</b>']
+    parts += ['<ul>'+''.join('<li>'+t+'</li>' for t in tracks)+'</ul>'] if tracks else ['<p>No recent tracks returned.</p>']
+    try:
+        top = request('https://api.spotify.com/v1/me/top/artists?limit=3&time_range=short_term', headers).get('items',[])
+        if top:
+            parts += ['<b>Top artists · last ~4 weeks</b>', '<ul>'+''.join('<li>'+link(a,a.get('name','Unknown artist'))+'</li>' for a in top)+'</ul>']
+    except Exception as e:
+        if getattr(e,'code',None) == 403:
+            parts += ['<p><sub>Top artists require the additional user-top-read permission.</sub></p>']
+        else:
+            print('::notice::Spotify top artists unavailable ('+str(getattr(e,'code',type(e).__name__))+').')
+    parts += ['<p><a href="https://open.spotify.com/">Open Spotify</a></p>', '</details>']
+    p = Path('README.md')
+    old = p.read_text(encoding='utf-8')
+    replacement = '<!-- music-insights:start -->\n'+'\n'.join(parts)+'\n<!-- music-insights:end -->'
+    p.write_text(re.sub(r'<!-- music-insights:start -->.*?<!-- music-insights:end -->',lambda m:replacement,old,flags=re.S),encoding='utf-8')
+
 spotify_only = os.getenv('SPOTIFY_ONLY') == 'true'
 integrations = {'Spotify API': None, 'WakaTime API': None, 'Profile generation': None}
 key = os.getenv('WAKATIME_API_KEY', '').strip()
@@ -77,6 +113,11 @@ if client and secret and refresh:
                 print('Spotify: latest played track rendered successfully.')
             else:
                 print('::notice::Spotify returned no recently played tracks; preserving previous card.')
+        if not spotify_only:
+            try:
+                spotify_insights(headers)
+            except Exception as e:
+                print('::notice::Spotify insights unavailable ('+str(getattr(e,'code',type(e).__name__))+').')
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         integrations['Spotify API'] = False
