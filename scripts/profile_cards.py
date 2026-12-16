@@ -87,9 +87,7 @@ def spotify_card(track=None, played_at=None, now_playing=False):
             svg(image_url, 150, body)
             previous = re.search(r'\.\/assets\/spotify-[a-f0-9]{16}\.svg', source)
             previous_path = Path(previous.group(0)).name if previous else ""
-            cover_html = f'<a href="{url}"><img src="{cover}" width="15%" alt="Album artwork"/></a> ' if cover else ""
-            width = "83%" if cover else "100%"
-            replacement = f'{cover_html}<a href="{url}"><img src="{image_url}" width="{width}" alt="{alt}"/></a>\n\n<sub>{"Playing at last check" if now_playing else "Last played"}: <a href="{url}">{escape(name)} — {escape(artists)}</a></sub>'
+            replacement = f'<a href="{url}"><img src="{image_url}" width="460" alt="{alt}"/></a>'
             source = re.sub(r'<!-- spotify-card:start -->.*?<!-- spotify-card:end -->', lambda m: '<!-- spotify-card:start -->\n'+replacement+'\n<!-- spotify-card:end -->', source, flags=re.S)
             readme.write_text(source, encoding="utf-8")
             # Keep current and previous assets for clients with an older cached README.
