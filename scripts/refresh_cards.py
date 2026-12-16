@@ -13,7 +13,7 @@ def card(path, title, lines, color):
     rows = ''.join(f'<text x="20" y="{52+i*25}" font-family="monospace" font-size="13" fill="#c9d1d9">{esc(line)}</text>' for i,line in enumerate(lines))
     Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#101419"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
 
-key = os.getenv('WAKATIME_API_KEY')
+key = os.getenv('WAKATIME_API_KEY', '').strip()
 if key:
     try:
         data = request('https://api.wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Bearer '+key})['data']
@@ -24,7 +24,13 @@ if key:
         card('assets/wakatime.svg','WAKATIME / CODING ACTIVITY',lines,'#58a6ff')
     except Exception as e:
         print('WakaTime update failed:', type(e).__name__, getattr(e, 'code', ''))
+        if getattr(e, 'code', None) == 401:
+            print('::error title=WakaTime authorization::Replace WAKATIME_API_KEY with a personal OAuth access token from https://wakatime.com/oauth (not the IDE API key).')
+        elif getattr(e, 'code', None) == 403:
+            print('::error title=WakaTime permissions::The OAuth token needs read_stats access.')
         waka_failed = True
+else:
+    print('::notice::WakaTime skipped: WAKATIME_API_KEY is not configured.')
 client = os.getenv('SPOTIFY_CLIENT_ID')
 secret = os.getenv('SPOTIFY_CLIENT_SECRET')
 refresh = os.getenv('SPOTIFY_REFRESH_TOKEN')
@@ -38,6 +44,9 @@ if client and secret and refresh:
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         spotify_failed = True
+
+else:
+    print('::notice::Spotify skipped: client ID, client secret or refresh token is missing.')
 
 # Render the portrait and real public GitHub contribution data.
 def render_portrait():
