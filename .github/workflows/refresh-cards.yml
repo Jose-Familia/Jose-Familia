@@ -9,6 +9,7 @@ on:
       - 'scripts/profile_cards.py'
   schedule:
     - cron: '17 */6 * * *'
+    - cron: '7,22,37,52 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -26,6 +27,7 @@ jobs:
         run: python3 -m pip install Pillow
       - name: Update cards
         env:
+          SPOTIFY_ONLY: ${{ github.event_name == 'schedule' && github.event.schedule == '7,22,37,52 * * * *' }}
           PROFILE_GITHUB_TOKEN: ${{ github.token }}
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
@@ -38,6 +40,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/header.svg assets/github.svg assets/wakatime.svg assets/spotify.svg README.md
+          git add -- 'assets/spotify-*.svg'
           if ! git diff --cached --quiet; then
             git commit -m "Refresh profile cards"
             for attempt in 1 2 3; do
