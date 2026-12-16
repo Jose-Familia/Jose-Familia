@@ -96,7 +96,9 @@ Operations    Observability / reliability / FinOps
 ### `08` / engineering notes
 
 <!-- blog:start -->
-[Read engineering notes on my portfolio](https://josefamilia.vercel.app/blog).
+- [AWS SQS: pensar en reintentos antes de añadir una cola](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
+- [Kubernetes: diseñar startup, readiness y liveness con intención](https://josefamilia.vercel.app/blog/kubernetes-probes-diseno-de-aplicaciones)
+- [Docker para una API Node: separar compilación y ejecución](https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa)
 <!-- blog:end -->
 
 ### `09` / soundtrack
