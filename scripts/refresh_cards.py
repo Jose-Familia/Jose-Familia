@@ -14,8 +14,9 @@ def card(path, title, lines, color):
     rows = ''.join(f'<text x="20" y="{52+i*25}" font-family="monospace" font-size="13" fill="#c9d1d9">{esc(line)}</text>' for i,line in enumerate(lines))
     Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#101419"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
 
+spotify_only = os.getenv('SPOTIFY_ONLY') == 'true'
 key = os.getenv('WAKATIME_API_KEY', '').strip()
-if key:
+if key and not spotify_only:
     try:
         data = request('https://api.wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Bearer '+key})['data']
         waka_card(data)
@@ -26,7 +27,7 @@ if key:
         elif getattr(e, 'code', None) == 403:
             print('::error title=WakaTime permissions::The OAuth token needs read_stats access.')
         waka_failed = True
-else:
+elif not spotify_only:
     print('::notice::WakaTime skipped: WAKATIME_API_KEY is not configured.')
 client = os.getenv('SPOTIFY_CLIENT_ID')
 secret = os.getenv('SPOTIFY_CLIENT_SECRET')
@@ -37,7 +38,10 @@ if client and secret and refresh:
         items = request('https://api.spotify.com/v1/me/player/recently-played?limit=1', {'Authorization':'Bearer '+token})['items']
         if items:
             track = items[0]['track']
-            spotify_card(track)
+            spotify_card(track, items[0].get('played_at'))
+            print('Spotify: latest played track rendered successfully.')
+        else:
+            print('::notice::Spotify returned no recently played tracks; preserving previous card.')
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         spotify_failed = True
@@ -92,7 +96,7 @@ def github_card():
     parts.append('<text x="12" y="220" class="muted" font-size="10">Public GitHub activity · rolling 12 months</text></g></svg>')
     Path('assets/github.svg').write_text(''.join(parts),encoding='utf-8')
 
-for task in (render_portrait, github_card):
+for task in (() if spotify_only else (render_portrait, github_card)):
     try:
         task()
     except Exception as e:
