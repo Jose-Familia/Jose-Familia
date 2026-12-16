@@ -1,17 +1,17 @@
 <img src="./assets/profile-hero.svg" width="100%" alt="José René Familia — Software development, cloud infrastructure and IT operations"/>
 
 <p>
-  <a href="https://josefamilia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2459D6?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Curriculum%20vitae-172D54?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="CV"/></a>
-  <a href="https://www.linkedin.com/in/jrfamilia/"><img src="https://img.shields.io/badge/LinkedIn-2459D6?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-172D54?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Blog"/></a>
+  <a href="https://josefamilia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-D71920?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Curriculum%20vitae-000000?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="CV"/></a>
+  <a href="https://www.linkedin.com/in/jrfamilia/"><img src="https://img.shields.io/badge/LinkedIn-D71920?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-000000?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Blog"/></a>
 </p>
 
 Computer Systems Engineering student at Universidad APEC and Network Analyst I. I am interested in developing maintainable applications, automating infrastructure and understanding how systems behave in production.
 
 **Current focus:** backend engineering, AWS architecture, infrastructure as code and reliable systems.
 
-## `01` — Selected work
+## Selected work
 
 <p align="center">
   <a href="https://github.com/Jose-Familia/IaC-project"><img src="./assets/featured-iac.svg" width="49%" alt="Infrastructure as Code Lab: local Kubernetes deployment of Next.js using Terraform, Docker and Minikube"/></a>
@@ -24,30 +24,30 @@ Computer Systems Engineering student at Universidad APEC and Network Analyst I. 
 
 Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [Live demo](https://digitalwavee.netlify.app/)
 
-## `02` — Technical toolkit
+## Technical toolkit
 
 | Focus | Technologies |
 | :--- | :--- |
 | **Software development** | <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,nestjs,react,nextjs,astro&amp;theme=dark" height="36" alt="TypeScript, JavaScript, Python, Node.js, NestJS, React, Next.js, Astro"/> |
 | **Cloud & delivery** | <img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,githubactions,git&amp;theme=dark" height="36" alt="AWS, Linux, Docker, Kubernetes, Terraform, GitHub Actions, Git"/> |
 | **Data & persistence** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&amp;theme=dark" height="36" alt="PostgreSQL, MongoDB, Redis, SQLite"/> |
-| **IT operations** | <img src="https://img.shields.io/badge/Dynatrace-172D54?style=flat-square&amp;logo=dynatrace&amp;logoColor=75aaff" alt="Dynatrace"/> <img src="https://img.shields.io/badge/Splunk-172D54?style=flat-square&amp;logo=splunk&amp;logoColor=75aaff" alt="Splunk"/> · Monitoring & automation |
+| **IT operations** | <img src="https://img.shields.io/badge/Dynatrace-000000?style=flat-square&amp;logo=dynatrace&amp;logoColor=ff4545" alt="Dynatrace"/> <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&amp;logo=splunk&amp;logoColor=ff4545" alt="Splunk"/> · Monitoring & automation |
 
 <sub>Technologies I work with or explore as part of my technical development.</sub>
 
-## `03` — Education & credentials
+## Education & credentials
 
 **Computer Systems Engineering** — Universidad APEC (UNAPEC) · In progress
 
 | Credential | Issuer |
 | :--- | :--- |
-| Full Stack Developer Certification Associate | <img src="https://img.shields.io/badge/Certiplus-2459D6?style=flat-square" alt="Certiplus"/> · 2026 |
-| SQL Associate | <img src="https://img.shields.io/badge/DataCamp-2459D6?style=flat-square" alt="DataCamp"/> · 2026 |
-| Desarrollo Web Full Stack – Nivel Intermedio | <img src="https://img.shields.io/badge/INDOTEL-2459D6?style=flat-square" alt="INDOTEL"/> · 2026 |
+| Full Stack Developer Certification Associate | <img src="https://img.shields.io/badge/Certiplus-D71920?style=flat-square" alt="Certiplus"/> · 2026 |
+| SQL Associate | <img src="https://img.shields.io/badge/DataCamp-D71920?style=flat-square" alt="DataCamp"/> · 2026 |
+| Desarrollo Web Full Stack – Nivel Intermedio | <img src="https://img.shields.io/badge/INDOTEL-D71920?style=flat-square" alt="INDOTEL"/> · 2026 |
 
 [Full education and training record](https://josefamilia.vercel.app/cv)
 
-## `04` — Engineering notes
+## Engineering notes
 
 <!-- blog:start -->
 - [AWS SQS: pensar en reintentos antes de añadir una cola](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
@@ -57,7 +57,7 @@ Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creat
 
 [Explore all articles](https://josefamilia.vercel.app/blog)
 
-## `05` — Activity
+## Activity
 
 <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/github.svg" width="100%" alt="Public GitHub contributions and activity"/></a>
 
