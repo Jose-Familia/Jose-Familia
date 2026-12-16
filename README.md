@@ -24,7 +24,7 @@
 ### `05` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/"><img src="./assets/spotify.svg" width="100%" alt="Spotify recently played"/></a>
+<a href="https://open.spotify.com/track/3LdpJLn1Xit2ja1yZgswQ4"><img src="./assets/spotify.svg" width="100%" alt="Spotify: CAMMINO PER MOSCOVA — Pucho, Mia"/></a>
 <!-- spotify-card:end -->
 
 
