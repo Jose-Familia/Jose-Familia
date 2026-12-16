@@ -7,6 +7,7 @@ import urllib.parse
 import urllib.request
 import urllib.error
 import webbrowser
+import time
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 REDIRECT = "http://127.0.0.1:8888/callback"
@@ -14,6 +15,8 @@ client = input("Spotify Client ID: ").strip()
 secret = getpass.getpass("Spotify Client Secret: ").strip()
 if not client or not secret:
     raise SystemExit("Both credentials are required.")
+if secret.startswith("spak_"):
+    raise SystemExit("This looks like a Spotify Soloist API key. Use the Web API Client Secret from your app Settings instead.")
 state = secrets.token_urlsafe(32)
 result = {}
 
@@ -44,10 +47,12 @@ with HTTPServer(("127.0.0.1", 8888), Callback) as server:
     print("Opening Spotify authorization. If needed, open this URL locally:")
     print(auth_url)
     webbrowser.open(auth_url)
-    while not result:
+    deadline = time.monotonic() + 300
+    while not result and time.monotonic() < deadline:
+        server.timeout = min(5, max(0.1, deadline - time.monotonic()))
         server.handle_request()
-        if not result:
-            raise SystemExit("No valid callback received. Retry authorization.")
+    if not result:
+        raise SystemExit("No valid callback received. Retry authorization.")
 
 if "code" not in result:
     raise SystemExit("Authorization was declined or unsuccessful.")
@@ -64,7 +69,22 @@ try:
     with urllib.request.urlopen(req, timeout=30) as response:
         token = json.load(response)["refresh_token"]
 except urllib.error.HTTPError as e:
-    raise SystemExit(f"Token exchange failed (HTTP {e.code}). Check app credentials and redirect URI.")
+    try:
+        response = json.loads(e.read(8192))
+        reason = response.get("error", "")
+    except (ValueError, AttributeError):
+        reason = ""
+    explanations = {
+        "invalid_client": "Check the Web API Client ID and Client Secret from the same application. A Soloist API key will not work.",
+        "invalid_grant": "The authorization code was rejected or expired. Confirm the registered redirect URI and authorize again.",
+        "invalid_request": "Spotify rejected the token request. Confirm the registered redirect URI and app configuration.",
+        "unauthorized_client": "This app is not authorized for this grant. Check the Web API app settings.",
+        "unsupported_grant_type": "Spotify rejected the OAuth grant type.",
+        "invalid_scope": "Check the requested user-read-recently-played scope.",
+    }
+    safe_reason = reason if isinstance(reason, str) and reason in explanations else "unknown_error"
+    print(f"Token exchange failed (HTTP {e.code}): {safe_reason}")
+    raise SystemExit(explanations.get(safe_reason, "Check the app configuration in the Spotify Developer Dashboard. No credentials were logged."))
 print("\nCopy this value into the GitHub repository secret SPOTIFY_REFRESH_TOKEN:")
 print(token)
 print("Keep this token private. Do not commit it or share it in chat.")
