@@ -1,90 +1,53 @@
-# José René Familia
+<img src="./assets/profile-hero.svg" width="100%" alt="José René Familia — Software development, cloud infrastructure and IT operations"/>
 
-**Software development / Cloud infrastructure / IT operations**
+<p>
+  <a href="https://josefamilia.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2459D6?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Curriculum%20vitae-172D54?style=flat-square&amp;logo=readme&amp;logoColor=white" alt="CV"/></a>
+  <a href="https://www.linkedin.com/in/jrfamilia/"><img src="https://img.shields.io/badge/LinkedIn-2459D6?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://josefamilia.vercel.app/blog"><img src="https://img.shields.io/badge/Engineering%20notes-172D54?style=flat-square&amp;logo=astro&amp;logoColor=white" alt="Blog"/></a>
+</p>
 
-Computer Systems Engineering student at Universidad APEC and Network Analyst I in Santo Domingo, Dominican Republic. Interested in backend development, infrastructure automation and reliable, cost-aware systems.
+Computer Systems Engineering student at Universidad APEC and Network Analyst I. I am interested in developing maintainable applications, automating infrastructure and understanding how systems behave in production.
 
-[Portfolio](https://josefamilia.vercel.app) · [CV](https://josefamilia.vercel.app/cv) · [LinkedIn](https://www.linkedin.com/in/jrfamilia/) · [Blog](https://josefamilia.vercel.app/blog)
+**Current focus:** backend engineering, AWS architecture, infrastructure as code and reliable systems.
 
-## Selected work
+## `01` — Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/Jose-Familia/IaC-project"><img src="./assets/featured-iac.svg" width="49%" alt="Infrastructure as Code Lab: local Kubernetes deployment of Next.js using Terraform, Docker and Minikube"/></a>
+  <a href="https://github.com/Jose-Familia/Registro_IoT_"><img src="./assets/featured-iot.svg" width="49%" alt="IoT Attendance: AWS and MongoDB academic architecture proposal, not deployed"/></a>
+  <a href="https://github.com/Jose-Familia/Nexo_TI"><img src="./assets/featured-nexo.svg" width="49%" alt="Nexo TI: desktop incident management and automation using Python and SQLite"/></a>
+  <a href="https://github.com/Jose-Familia/Portfolio2026-Astro"><img src="./assets/featured-portfolio.svg" width="49%" alt="Personal portfolio: Astro, TypeScript and Keystatic"/></a>
+</p>
 
-**[Infrastructure as Code Lab](https://github.com/Jose-Familia/IaC-project)**
+[Architecture & setup — IaC](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance) · [IoT diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas) · [Nexo technical docs](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
 
-Local Kubernetes lab for deploying a containerized Next.js application with declarative infrastructure.
+Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [Live demo](https://digitalwavee.netlify.app/)
 
-`Terraform` `Docker` `Minikube`
+## `02` — Technical toolkit
 
-[Architecture & setup](https://github.com/Jose-Familia/IaC-project#arquitectura-y-alcance)
-
-</td>
-<td width="50%" valign="top">
-
-**[IoT Attendance Architecture](https://github.com/Jose-Familia/Registro_IoT_)**
-
-Academic design proposal for student attendance registration using connected devices and cloud services. Not deployed.
-
-`AWS` `IoT` `MongoDB`
-
-[Architecture diagrams](https://github.com/Jose-Familia/Registro_IoT_/tree/main/diagramas)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**[Nexo TI](https://github.com/Jose-Familia/Nexo_TI)**
-
-Desktop incident management application with a knowledge base, reporting and backup automation.
-
-`Python` `SQLite` `Tkinter`
-
-[Technical documentation](https://github.com/Jose-Familia/Nexo_TI/blob/main/docs/ARQUITECTURA.md)
-
-</td>
-<td valign="top">
-
-**[Personal portfolio](https://github.com/Jose-Familia/Portfolio2026-Astro)**
-
-Professional website for technical projects, engineering articles and curriculum vitae.
-
-`Astro` `TypeScript` `Keystatic`
-
-[Visit website](https://josefamilia.vercel.app)
-
-</td>
-</tr>
-</table>
-
-Additional work: [DigitalWave — responsive creative agency website](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) · [Live demo](https://digitalwavee.netlify.app/)
-
-## Technical focus
-
-| Area | Technologies |
+| Focus | Technologies |
 | :--- | :--- |
-| Software | TypeScript, JavaScript, Python, Node.js, React, Next.js |
-| Infrastructure | AWS, Linux, Docker, Kubernetes, Terraform |
-| Data | SQL, PostgreSQL, MongoDB, Redis |
-| Operations | Git, GitHub Actions, Dynatrace, Splunk |
+| **Software development** | <img src="https://skillicons.dev/icons?i=ts,js,python,nodejs,nestjs,react,nextjs,astro&amp;theme=dark" height="36" alt="TypeScript, JavaScript, Python, Node.js, NestJS, React, Next.js, Astro"/> |
+| **Cloud & delivery** | <img src="https://skillicons.dev/icons?i=aws,linux,docker,kubernetes,terraform,githubactions,git&amp;theme=dark" height="36" alt="AWS, Linux, Docker, Kubernetes, Terraform, GitHub Actions, Git"/> |
+| **Data & persistence** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite&amp;theme=dark" height="36" alt="PostgreSQL, MongoDB, Redis, SQLite"/> |
+| **IT operations** | <img src="https://img.shields.io/badge/Dynatrace-172D54?style=flat-square&amp;logo=dynatrace&amp;logoColor=75aaff" alt="Dynatrace"/> <img src="https://img.shields.io/badge/Splunk-172D54?style=flat-square&amp;logo=splunk&amp;logoColor=75aaff" alt="Splunk"/> · Monitoring & automation |
 
-Currently studying AWS architecture, backend engineering and infrastructure as code.
+<sub>Technologies I work with or explore as part of my technical development.</sub>
 
-## Education & credentials
+## `03` — Education & credentials
 
-**Computer Systems Engineering** · Universidad APEC (in progress)
+**Computer Systems Engineering** — Universidad APEC (UNAPEC) · In progress
 
 | Credential | Issuer |
 | :--- | :--- |
-| Full Stack Developer Certification Associate | Certiplus · 2026 |
-| SQL Associate | DataCamp · 2026 |
-| Desarrollo Web Full Stack – Nivel Intermedio | INDOTEL · 2026 |
+| Full Stack Developer Certification Associate | <img src="https://img.shields.io/badge/Certiplus-2459D6?style=flat-square" alt="Certiplus"/> · 2026 |
+| SQL Associate | <img src="https://img.shields.io/badge/DataCamp-2459D6?style=flat-square" alt="DataCamp"/> · 2026 |
+| Desarrollo Web Full Stack – Nivel Intermedio | <img src="https://img.shields.io/badge/INDOTEL-2459D6?style=flat-square" alt="INDOTEL"/> · 2026 |
 
-[Complete education and training record](https://josefamilia.vercel.app/cv)
+[Full education and training record](https://josefamilia.vercel.app/cv)
 
-## Engineering notes
+## `04` — Engineering notes
 
 <!-- blog:start -->
 - [AWS SQS: pensar en reintentos antes de añadir una cola](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
@@ -92,21 +55,23 @@ Currently studying AWS architecture, backend engineering and infrastructure as c
 - [Docker para una API Node: separar compilación y ejecución](https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa)
 <!-- blog:end -->
 
-[All articles](https://josefamilia.vercel.app/blog)
+[Explore all articles](https://josefamilia.vercel.app/blog)
 
-## Beyond the code
+## `05` — Activity
 
-[Development activity and public service monitoring](ENGINEERING-DASHBOARD.md) · GitHub, WakaTime and automated HTTP checks.
+<a href="ENGINEERING-DASHBOARD.md"><img src="./assets/github.svg" width="100%" alt="Public GitHub contributions and activity"/></a>
 
-<details>
-<summary>Weekly coding activity &amp; Spotify</summary>
-
-<img src="./assets/wakatime.svg" width="460" alt="Weekly coding activity"/>
-
+<p align="center">
+  <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-684fb54bca739893.svg" width="460" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
+<a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-684fb54bca739893.svg" width="49%" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
 <!-- spotify-card:end -->
+</p>
 
-<sub>Periodically refreshed snapshots.</sub>
+[Detailed engineering dashboard](ENGINEERING-DASHBOARD.md) — language analytics, coding history and public service checks.
 
-</details>
+<sub>Activity and playback are periodic snapshots, not live measurements.</sub>
+
+---
+
+<sub>José René Familia · Always learning. Always building.</sub>
