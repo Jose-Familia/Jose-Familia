@@ -116,7 +116,7 @@ if client and secret and refresh:
                 print('Spotify: latest played track rendered successfully.')
             else:
                 print('::notice::Spotify returned no recently played tracks; preserving previous card.')
-        if not spotify_only:
+        if not spotify_only and '<!-- music-insights:start -->' in Path('README.md').read_text(encoding='utf-8'):
             try:
                 spotify_insights(headers)
             except Exception as e:
