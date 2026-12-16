@@ -42,7 +42,7 @@ with HTTPServer(("127.0.0.1", 8888), Callback) as server:
     server.timeout = 300
     auth_url = "https://accounts.spotify.com/authorize?" + urllib.parse.urlencode({
         "client_id": client, "response_type": "code", "redirect_uri": REDIRECT,
-        "scope": "user-read-recently-played", "state": state, "show_dialog": "true",
+        "scope": "user-read-recently-played user-read-currently-playing", "state": state, "show_dialog": "true",
     })
     print("Opening Spotify authorization. If needed, open this URL locally:")
     print(auth_url)
@@ -80,7 +80,7 @@ except urllib.error.HTTPError as e:
         "invalid_request": "Spotify rejected the token request. Confirm the registered redirect URI and app configuration.",
         "unauthorized_client": "This app is not authorized for this grant. Check the Web API app settings.",
         "unsupported_grant_type": "Spotify rejected the OAuth grant type.",
-        "invalid_scope": "Check the requested user-read-recently-played scope.",
+        "invalid_scope": "Check the requested user-read-recently-played and user-read-currently-playing scopes.",
     }
     safe_reason = reason if isinstance(reason, str) and reason in explanations else "unknown_error"
     print(f"Token exchange failed (HTTP {e.code}): {safe_reason}")
