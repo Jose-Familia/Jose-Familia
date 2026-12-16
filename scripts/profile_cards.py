@@ -18,6 +18,7 @@ def rect(x, y, w, h, color, radius=4):
 def svg(path, height, body):
     source = f'<svg xmlns="http://www.w3.org/2000/svg" width="760" height="{height}" viewBox="0 0 760 {height}"><rect x=".5" y=".5" width="759" height="{height-1}" rx="10" fill="#0d1117" stroke="#25364a"/><g font-family="Arial, Helvetica, sans-serif">{body}</g></svg>'
     Path(path).write_text(source, encoding="utf-8")
+    return source
 
 def waka_card(data):
     langs = data.get("languages") or []
@@ -44,7 +45,7 @@ def waka_card(data):
             body += txt(735, y+12, f'{lang.get("text", "")}  ·  {pct:.1f}%', 12, MUTED, 400, 'text-anchor="end"')
     svg("assets/wakatime.svg", height, body)
 
-def spotify_card(track=None):
+def spotify_card(track=None, played_at=None):
     body = rect(20, 20, 110, 110, "#142238", 8)
     body += '<circle cx="75" cy="75" r="37" fill="#0d1117" stroke="#294665"/><circle cx="75" cy="75" r="27" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="18" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="8" fill="#58a6ff"/><circle cx="75" cy="75" r="2.5" fill="#0d1117"/>'
     body += '<circle cx="155" cy="29" r="9" fill="#1ed760"/><g stroke="#0d1117" fill="none" stroke-linecap="round"><path d="M149 27q6-2 12 1" stroke-width="1.5"/><path d="M150 30q5-1.5 10 1" stroke-width="1.2"/><path d="M151 33q4-1 8 0" stroke-width="1"/></g>'
@@ -60,14 +61,18 @@ def spotify_card(track=None):
         body += txt(150, 92, short(artists, 68), 14, "#a8b3c2")
         body += txt(150, 114, short(album, 78), 12, MUTED)
         body += txt(150, 135, "LISTEN ON SPOTIFY", 10, BLUE, 700)
+        if played_at:
+            stamp = str(played_at)[:16].replace("T", " ") + " UTC"
+            body += txt(736, 135, stamp, 10, MUTED, 400, 'text-anchor="end"')
         url = track.get("external_urls", {}).get("spotify", "")
         if re.fullmatch(r"https://open\.spotify\.com/track/[A-Za-z0-9]+", url):
             readme = Path("README.md")
             source = readme.read_text(encoding="utf-8")
             alt = escape(f"Spotify: {name} — {artists}", quote=True)
             version = hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
-            image_url = "https://raw.githubusercontent.com/Jose-Familia/Jose-Familia/main/assets/spotify.svg?v=" + version
-            replacement = f'<a href="{url}"><img src="{image_url}" width="100%" alt="{alt}"/></a>'
+            image_url = "./assets/spotify-" + version + ".svg"
+            svg(image_url, 150, body)
+            replacement = f'<a href="{url}"><img src="{image_url}" width="100%" alt="{alt}"/></a>\n\n<sub>Last played: <a href="{url}">{escape(name)} — {escape(artists)}</a></sub>'
             source = re.sub(r'<!-- spotify-card:start -->.*?<!-- spotify-card:end -->', lambda m: '<!-- spotify-card:start -->\n'+replacement+'\n<!-- spotify-card:end -->', source, flags=re.S)
             readme.write_text(source, encoding="utf-8")
     else:
