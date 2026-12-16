@@ -2,6 +2,8 @@ import os, json, base64, urllib.request, urllib.parse, urllib.error, html
 from datetime import datetime, timezone
 from pathlib import Path
 from profile_cards import waka_card, spotify_card
+from engineering_dashboard import coding_analytics, run_dashboard
+from datetime import timedelta
 
 def request(url, headers, data=None):
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers, data=data), timeout=30) as res:
@@ -18,17 +20,34 @@ def card(path, title, lines, color):
     Path(path).write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="720" height="{height}" viewBox="0 0 720 {height}"><rect width="720" height="{height}" rx="6" fill="#101419"/><rect x=".5" y=".5" width="719" height="{height-1}" rx="6" fill="none" stroke="#30363d"/><circle cx="20" cy="23" r="5" fill="{color}"/><text x="34" y="28" font-family="monospace" font-size="14" font-weight="bold" fill="{color}">{esc(title)}</text>{rows}</svg>', encoding='utf-8')
 
 spotify_only = os.getenv('SPOTIFY_ONLY') == 'true'
+integrations = {'Spotify API': None, 'WakaTime API': None, 'Profile generation': None}
 key = os.getenv('WAKATIME_API_KEY', '').strip()
 if key and not spotify_only:
     try:
         data = request('https://api.wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Bearer '+key})['data']
         waka_card(data)
+        integrations['WakaTime API'] = True
+        monthly = None
+        summaries = None
+        try:
+            monthly = request('https://api.wakatime.com/api/v1/users/current/stats/last_30_days', {'Authorization':'Bearer '+key})['data']
+        except Exception as e:
+            print('::notice::WakaTime 30-day stats unavailable (' + str(getattr(e, 'code', type(e).__name__)) + ').')
+        try:
+            end = datetime.now(timezone.utc).date()
+            start = end - timedelta(days=6)
+            query = urllib.parse.urlencode({'start': start.isoformat(), 'end': end.isoformat()})
+            summaries = request('https://api.wakatime.com/api/v1/users/current/summaries?'+query, {'Authorization':'Bearer '+key})
+        except Exception as e:
+            print('::notice::Daily summaries unavailable (' + str(getattr(e, 'code', type(e).__name__)) + ').')
+        coding_analytics(data, monthly, summaries)
     except Exception as e:
         print('WakaTime update failed:', type(e).__name__, getattr(e, 'code', ''))
         if getattr(e, 'code', None) == 401:
             print('::error title=WakaTime authorization::Replace WAKATIME_API_KEY with a personal OAuth access token from https://wakatime.com/oauth (not the IDE API key).')
         elif getattr(e, 'code', None) == 403:
             print('::error title=WakaTime permissions::The OAuth token needs read_stats access.')
+        integrations['WakaTime API'] = False
         waka_failed = True
 elif not spotify_only:
     print('::notice::WakaTime skipped: WAKATIME_API_KEY is not configured.')
@@ -39,6 +58,7 @@ if client and secret and refresh:
     try:
         token = request('https://accounts.spotify.com/api/token', {'Authorization':'Basic '+base64.b64encode((client+':'+secret).encode()).decode(),'Content-Type':'application/x-www-form-urlencoded'},urllib.parse.urlencode({'grant_type':'refresh_token','refresh_token':refresh}).encode())['access_token']
         headers = {'Authorization': 'Bearer ' + token}
+        integrations['Spotify API'] = True
         current = None
         try:
             current = request('https://api.spotify.com/v1/me/player/currently-playing', headers)
@@ -59,6 +79,7 @@ if client and secret and refresh:
                 print('::notice::Spotify returned no recently played tracks; preserving previous card.')
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
+        integrations['Spotify API'] = False
         spotify_failed = True
 
 else:
@@ -116,6 +137,14 @@ for task in (() if spotify_only else (render_portrait, github_card)):
         task()
     except Exception as e:
         print(task.__name__, 'failed:', type(e).__name__)
+        profile_failed = True
+
+if not spotify_only:
+    integrations['Profile generation'] = not bool(globals().get('profile_failed'))
+    try:
+        run_dashboard(integrations)
+    except Exception as e:
+        print('::warning::Engineering dashboard refresh failed (' + type(e).__name__ + ').')
         profile_failed = True
 
 if globals().get('waka_failed') or globals().get('spotify_failed') or globals().get('profile_failed'):
