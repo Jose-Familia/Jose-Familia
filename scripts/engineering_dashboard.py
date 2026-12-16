@@ -18,7 +18,7 @@ PROJECTS = [
     ("digitalwave", "DigitalWave-Creative-Agency", "Frontend development", "HTML · CSS · JavaScript", "Responsive creative agency site", "https://digitalwavee.netlify.app/"),
     ("nexo", "Nexo_TI", "IT operations", "Python · Tkinter · SQLite", "Ticket management and automation", None),
 ]
-ACCENTS = ["#58a6ff", "#2dd4bf", "#a78bfa", "#f2cc60", "#f778ba", "#7d8590"]
+ACCENTS = ["#ff4545", "#2dd4bf", "#a78bfa", "#f2cc60", "#f778ba", "#7d8590"]
 NS = "{http://www.w3.org/2000/svg}"
 
 def get(url, headers=None):
@@ -50,14 +50,14 @@ def small_project(p, info=None, ci="Not checked", release=""):
     display = "DigitalWave" if key == "digitalwave" else repo
     lines = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="174" viewBox="0 0 360 174">',
-        '<rect x=".5" y=".5" width="359" height="173" rx="9" fill="#0d1117" stroke="#25364a"/><g font-family="Arial, Helvetica, sans-serif">',
+        '<rect x=".5" y=".5" width="359" height="173" rx="9" fill="#000000" stroke="#492020"/><g font-family="Arial, Helvetica, sans-serif">',
         rect(16, 16, 4, 12, BLUE),
         txt(28, 26, category.upper(), 10, MUTED, 700),
         txt(340, 26, "↗", 16, BLUE, 700, 'text-anchor="end"'),
         txt(16, 53, display, 20, WHITE, 700),
-        txt(16, 76, description, 12, "#a8b3c2"),
-        txt(16, 98, tags, 11, "#79c0ff"),
-        rect(16, 109, 328, 1, "#25364a", 0),
+        txt(16, 76, description, 12, "#b8b8b8"),
+        txt(16, 98, tags, 11, "#ff7777"),
+        rect(16, 109, 328, 1, "#492020", 0),
         txt(16, 129, f"{commit_label} · {date}", 11, MUTED),
         txt(344, 129, f"{lang}", 11, WHITE, 600, 'text-anchor="end"'),
         txt(16, 152, "CI: "+ci, 11, "#3fb950" if ci=="passing" else "#f2cc60" if ci=="failing" else MUTED),
@@ -118,7 +118,7 @@ def projects_and_languages():
             top.append(("Other",remainder))
         radius = 73
         circumference = 2 * math.pi * radius
-        body += '<circle cx="130" cy="145" r="73" fill="none" stroke="#1c2d42" stroke-width="25"/>'
+        body += '<circle cx="130" cy="145" r="73" fill="none" stroke="#252020" stroke-width="25"/>'
         offset = 0
         for i, (name, n) in enumerate(top):
             length = circumference*n/total
@@ -159,7 +159,7 @@ def snake():
     route = "M"+" L".join(f"{19.5+col*14},{54.5+row*14}" for col,row,*_ in cells)
     for index in range(6, -1, -1):
         radius = 4.4 if index == 0 else 4.1 - index*.25
-        fill = "#b3d8ff" if index == 0 else "#58a6ff"
+        fill = "#ffd1d1" if index == 0 else "#ff4545"
         body += f'<circle cx="0" cy="0" r="{radius}" fill="{fill}" opacity="{1-index*.10:.2f}"><animateMotion begin="{-index*.13}s" dur="35s" repeatCount="indefinite" path="{route}"/></circle>'
     body += txt(24,166,"Animated traversal of real contributions · no simulated activity",11,MUTED)
     svg("assets/snake.svg",180,body)
@@ -272,7 +272,7 @@ def coding_analytics(stats, monthly=None, summaries=None):
             body+=txt(x+36,154-height,f"{n/3600:.1f}h",10,WHITE,400,'text-anchor="middle"')
     else:
         body+=txt(24,99,"Daily summary unavailable (requires read_summaries permission).",13,MUTED)
-    body+=rect(24,193,712,1,"#25364a",0)
+    body+=rect(24,193,712,1,"#492020",0)
     body+=txt(24,220,"30-DAY CODING TIME",11,MUTED,700)
     body+=txt(24,249,(monthly or {}).get("human_readable_total") or "Unavailable",22,WHITE,700)
     body+=txt(395,220,"TOP EDITOR",11,MUTED,700)
