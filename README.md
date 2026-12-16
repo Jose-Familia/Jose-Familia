@@ -24,7 +24,7 @@
 ### `05` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF"><img src="./assets/spotify-b2236d09e6a08326.svg" width="100%" alt="Spotify: NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy"/></a>
+<a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF"><img src="./assets/spotify-35a13b3560f3aad2.svg" width="100%" alt="Spotify: NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy"/></a>
 
 <sub>Last played: <a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF">NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy</a></sub>
 <!-- spotify-card:end -->
