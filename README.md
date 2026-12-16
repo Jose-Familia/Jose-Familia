@@ -78,6 +78,12 @@ I like building applications, exploring the infrastructure behind them and under
 
 **Earned credentials** · [Full CV and training record](https://josefamilia.vercel.app/cv)
 
+<p align="left">
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/Certiplus-Full%20Stack%20Associate-285a91?style=flat-square" alt="Certiplus Full Stack Developer Certification Associate"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/DataCamp-SQL%20Associate-137c70?style=flat-square" alt="DataCamp SQL Associate"/></a>
+  <a href="https://josefamilia.vercel.app/cv"><img src="https://img.shields.io/badge/INDOTEL-Full%20Stack%20Intermedio-7257a5?style=flat-square" alt="INDOTEL Full Stack Nivel Intermedio"/></a>
+</p>
+
 - **Full Stack Developer Certification Associate** — Certiplus · Nov 2026
 - **SQL Associate** — DataCamp · Feb 2026
 - **Desarrollo Web Full Stack - Nivel Intermedio** — INDOTEL · Jan 2026
