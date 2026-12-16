@@ -91,22 +91,25 @@ client = os.getenv('SPOTIFY_CLIENT_ID')
 secret = os.getenv('SPOTIFY_CLIENT_SECRET')
 refresh = os.getenv('SPOTIFY_REFRESH_TOKEN')
 if client and secret and refresh:
+    stage = 'token refresh'
     try:
         token = request('https://accounts.spotify.com/api/token', {'Authorization':'Basic '+base64.b64encode((client+':'+secret).encode()).decode(),'Content-Type':'application/x-www-form-urlencoded'},urllib.parse.urlencode({'grant_type':'refresh_token','refresh_token':refresh}).encode())['access_token']
         headers = {'Authorization': 'Bearer ' + token}
         integrations['Spotify API'] = True
         current = None
+        stage = 'currently playing'
         try:
             current = request('https://api.spotify.com/v1/me/player/currently-playing', headers)
         except urllib.error.HTTPError as e:
-            if e.code != 403:
+            if e.code not in (401, 403, 404):
                 raise
-            print('::warning::Current playback unavailable (403). Check user-read-currently-playing on the refresh token. Using recent history instead.')
+            print('::warning::Current playback unavailable ('+str(e.code)+'). Falling back to recently played tracks. Check user-read-currently-playing on the refresh token.')
         track = current.get('item') if current and current.get('is_playing') else None
         if track and track.get('type') == 'track' and not track.get('is_local') and track.get('external_urls', {}).get('spotify'):
             spotify_card(track, datetime.now(timezone.utc).isoformat(), now_playing=True)
             print('Spotify: current playback rendered successfully.')
         else:
+            stage = 'recent playback history'
             items = request('https://api.spotify.com/v1/me/player/recently-played?limit=1', headers)['items']
             if items:
                 spotify_card(items[0]['track'], items[0].get('played_at'))
@@ -119,7 +122,7 @@ if client and secret and refresh:
             except Exception as e:
                 print('::notice::Spotify insights unavailable ('+str(getattr(e,'code',type(e).__name__))+').')
     except Exception as e:
-        print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
+        print('Spotify update failed during '+stage+':', type(e).__name__, getattr(e, 'code', ''))
         integrations['Spotify API'] = False
         spotify_failed = True
 
