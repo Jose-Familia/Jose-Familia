@@ -249,9 +249,16 @@ def publications():
         print("::notice::No article cards found on portfolio; retaining existing links.")
         return
     lines=[]
-    for name,href in parser.posts[:3]:
-        label=escape(name).replace("[","&#91;").replace("]","&#93;")
-        lines.append(f"- [{label}]({urljoin(SITE,href)})")
+    for index,(name,href) in enumerate(parser.posts[:3],1):
+        label=escape(name,quote=True)
+        width=int(len(name)*7.85+5)
+        asset=f"assets/link-article-{index}.svg"
+        markup=(f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="19" viewBox="0 0 {width} 19">'
+                '<style>.link{fill:#d71920}@media(prefers-color-scheme:dark){.link{fill:#ff4545}}</style>'
+                f'<text x="1" y="14" font-family="monospace" font-size="13" font-weight="600" class="link">{label}</text></svg>')
+        Path(asset).write_text(markup,encoding="utf-8")
+        url=escape(urljoin(SITE,href),quote=True)
+        lines.append(f'- <a href="{url}"><img src="./{asset}" alt="{label}"/></a>')
     readme=Path("README.md")
     original=readme.read_text()
     replacement="<!-- blog:start -->\n"+"\n".join(lines)+"\n<!-- blog:end -->"
