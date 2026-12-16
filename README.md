@@ -50,9 +50,9 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 ## Engineering notes
 
 <!-- blog:start -->
-- [![AWS SQS: pensar en reintentos antes de añadir una cola](./assets/link-article-1.svg)](https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia)
-- [![Kubernetes: diseñar startup, readiness y liveness con intención](./assets/link-article-2.svg)](https://josefamilia.vercel.app/blog/kubernetes-probes-diseno-de-aplicaciones)
-- [![Docker para una API Node: separar compilación y ejecución](./assets/link-article-3.svg)](https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa)
+- <a href="https://josefamilia.vercel.app/blog/aws-sqs-reintentos-idempotencia"><img src="./assets/link-article-1.svg" alt="AWS SQS: pensar en reintentos antes de añadir una cola"/></a>
+- <a href="https://josefamilia.vercel.app/blog/kubernetes-probes-diseno-de-aplicaciones"><img src="./assets/link-article-2.svg" alt="Kubernetes: diseñar startup, readiness y liveness con intención"/></a>
+- <a href="https://josefamilia.vercel.app/blog/docker-imagen-node-multietapa"><img src="./assets/link-article-3.svg" alt="Docker para una API Node: separar compilación y ejecución"/></a>
 <!-- blog:end -->
 
 [![Explore all articles](./assets/link-articles.svg)](https://josefamilia.vercel.app/blog)
