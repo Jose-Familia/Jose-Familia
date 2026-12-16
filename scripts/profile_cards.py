@@ -4,6 +4,7 @@ from html import escape
 import re
 import hashlib
 from urllib.parse import urlsplit
+from datetime import datetime, timezone
 
 BLUE = "#58a6ff"
 MUTED = "#8b949e"
@@ -48,10 +49,20 @@ def waka_card(data):
 def spotify_card(track=None, played_at=None, now_playing=False):
     label = 'NOW PLAYING' if now_playing else 'LAST PLAYED'
     status_color = '#1ed760' if now_playing else MUTED
+    cover = ''
+    for image in (track or {}).get('album', {}).get('images', []):
+        candidate = image.get('url', '')
+        if re.fullmatch(r'https://i\.scdn\.co/image/[A-Za-z0-9]+', candidate):
+            cover = candidate
+            if image.get('width', 640) <= 300:
+                break
     body = rect(20, 20, 110, 110, "#142238", 8)
     body += '<circle cx="75" cy="75" r="37" fill="#0d1117" stroke="#294665"/><circle cx="75" cy="75" r="27" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="18" fill="none" stroke="#243e5b"/><circle cx="75" cy="75" r="8" fill="#58a6ff"/><circle cx="75" cy="75" r="2.5" fill="#0d1117"/>'
     body += '<circle cx="155" cy="29" r="9" fill="#1ed760"/><g stroke="#0d1117" fill="none" stroke-linecap="round"><path d="M149 27q6-2 12 1" stroke-width="1.5"/><path d="M150 30q5-1.5 10 1" stroke-width="1.2"/><path d="M151 33q4-1 8 0" stroke-width="1"/></g>'
     body += txt(170, 33, "Spotify", 14, "#1ed760", 700)
+    if now_playing:
+        for i, height in enumerate((10, 22, 15, 30, 13)):
+            body += f'<rect x="{45+i*12}" y="{100-height/2}" width="5" height="{height}" rx="2" fill="#58a6ff"><animate attributeName="opacity" values=".35;1;.35" dur="{0.7+i*.13}s" repeatCount="indefinite"/></rect>'
     body += txt(736, 33, label, 11, status_color, 700, 'text-anchor="end"')
     if track:
         name = str(track.get("name") or "Unknown track")
@@ -74,9 +85,17 @@ def spotify_card(track=None, played_at=None, now_playing=False):
             version = hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
             image_url = "./assets/spotify-" + version + ".svg"
             svg(image_url, 150, body)
-            replacement = f'<a href="{url}"><img src="{image_url}" width="100%" alt="{alt}"/></a>\n\n<sub>{"Now playing" if now_playing else "Last played"}: <a href="{url}">{escape(name)} — {escape(artists)}</a></sub>'
+            previous = re.search(r'\.\/assets\/spotify-[a-f0-9]{16}\.svg', source)
+            previous_path = Path(previous.group(0)).name if previous else ""
+            cover_html = f'<a href="{url}"><img src="{cover}" width="15%" alt="Album artwork"/></a> ' if cover else ""
+            width = "83%" if cover else "100%"
+            replacement = f'{cover_html}<a href="{url}"><img src="{image_url}" width="{width}" alt="{alt}"/></a>\n\n<sub>{"Playing at last check" if now_playing else "Last played"}: <a href="{url}">{escape(name)} — {escape(artists)}</a></sub>'
             source = re.sub(r'<!-- spotify-card:start -->.*?<!-- spotify-card:end -->', lambda m: '<!-- spotify-card:start -->\n'+replacement+'\n<!-- spotify-card:end -->', source, flags=re.S)
             readme.write_text(source, encoding="utf-8")
+            # Keep current and previous assets for clients with an older cached README.
+            for old in Path("assets").glob("spotify-*.svg"):
+                if re.fullmatch(r"spotify-[a-f0-9]{16}\.svg", old.name) and old.name not in (Path(image_url).name, previous_path):
+                    old.unlink()
     else:
         body += txt(150, 72, "Connect your Spotify account", 21, WHITE, 700)
         body += txt(150, 97, "Last played track will appear after authorization.", 14, MUTED)
