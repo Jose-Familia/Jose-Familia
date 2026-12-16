@@ -1,68 +1,53 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="José Familia — Software development, cloud and automation" />
 
-<table><tr><td width="24%"><img src="https://avatars.githubusercontent.com/u/128924389?v=4" width="150" alt="José Familia"/></td><td><img src="./assets/header.svg" width="540" alt="José Familia — Cloud and software development"/></td></tr></table>
+#### 🔹 `about` · git log --oneline
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=vercel&logoColor=ef4444)](https://josefamilia.vercel.app/) [![GitHub](https://img.shields.io/badge/GITHUB-0d1117?style=flat-square&logo=github&logoColor=ef4444)](https://github.com/Jose-Familia) [![Spotify](https://img.shields.io/badge/SPOTIFY-0d1117?style=flat-square&logo=spotify&logoColor=1ED760)](https://open.spotify.com/) [![WakaTime](https://img.shields.io/badge/WAKATIME-0d1117?style=flat-square&logo=wakatime&logoColor=ef4444)](https://wakatime.com/)
+<img src="./assets/about.svg" width="100%" alt="Now: Cloud architecture and software development. Work: Network Analyst I. Education: Computer Systems Engineering at UNAPEC. Focus: backend, infrastructure and automation." />
 
-</div>
+#### 🔹 `stack` · ls ./tools
 
-### ▪ `01 / identity` — git log --oneline
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,go,java,nodejs,nestjs,react,nextjs,astro&theme=dark&perline=10" alt="JavaScript, TypeScript, Python, Go, Java, Node.js, NestJS, React, Next.js, Astro" width="92%"/>
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,jenkins,postgres,mongodb,redis,linux,git&theme=dark&perline=10" alt="AWS, Docker, Kubernetes, Terraform, Jenkins, PostgreSQL, MongoDB, Redis, Linux, Git" width="92%"/>
+</p>
 
-```text
-● NOW   Cloud architecture & software development
-│
-● WORK  Network Analyst I · Application monitoring
-│
-● EDU   Computer Systems Engineering · UNAPEC
-│
-● FOCUS Backend · Infrastructure · Automation
-│
-○ NEXT  Reliable, scalable and cost-aware systems
-```
+#### 🔹 `stats` · git shortlog
 
-### ▪ `02 / toolkit` — ls ./stack
+<img src="./assets/github.svg" width="100%" alt="GitHub contribution statistics and heatmap"/>
 
-<div align="center">
+#### 🔹 `coding` · wakatime --last 7d
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,go,java,nodejs,nestjs,react,nextjs,astro,postgres,mongodb,redis,aws,docker,kubernetes,terraform,jenkins,linux,git&theme=dark&perline=10" alt="Technologies"/>
-
-</div>
-
-### ▪ `03 / activity` — git stats
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Jose-Familia&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ef4444&icon_color=ef4444&text_color=c9d1d9" width="49%" alt="GitHub statistics"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jose-Familia&layout=compact&hide_border=true&bg_color=0d1117&title_color=ef4444&text_color=c9d1d9" width="42%" alt="Top languages"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jose-Familia&bg_color=0d1117&color=ef4444&line=ef4444&point=ffffff&hide_border=true" width="100%" alt="GitHub activity"/>
-</div>
-
-### ▪ `04 / coding & sound` — current session
-
-<div align="center">
 <img src="./assets/wakatime.svg" width="100%" alt="WakaTime coding activity"/>
+
+#### 🔹 `sound` · last played
+
+[![Spotify](https://img.shields.io/badge/SPOTIFY-0d1117?style=flat-square&logo=spotify&logoColor=1ED760)](https://open.spotify.com/)
+
 <a href="https://open.spotify.com/"><img src="./assets/spotify.svg" width="100%" alt="Spotify recently played"/></a>
-</div>
 
-### ▪ `05 / selected projects` — ls ./repositories
+#### 🔹 `projects` · git repo list --pinned
 
-| Repository | Description |
-| :--- | :--- |
-| [**IaC-project**](https://github.com/Jose-Familia/IaC-project) | Terraform · Docker · Minikube · Next.js |
-| [**Registro_IoT_**](https://github.com/Jose-Familia/Registro_IoT_) | AWS architecture proposal · IoT · MongoDB |
-| [**Portfolio2026-Astro**](https://github.com/Jose-Familia/Portfolio2026-Astro) | Personal portfolio · Astro |
-| [**DigitalWave-Creative-Agency**](https://github.com/Jose-Familia/DigitalWave-Creative-Agency) | Creative web development |
+**[IaC-project](https://github.com/Jose-Familia/IaC-project)**  
+Reproducible development environment with Terraform, Docker and Minikube.  
+`Terraform` · `Docker` · `Next.js`
 
-### ▪ `06 / learning` — cat roadmap.txt
+**[Registro_IoT_](https://github.com/Jose-Familia/Registro_IoT_)**  
+Cloud architecture proposal for an IoT student attendance system.  
+`AWS` · `IoT` · `MongoDB`
 
-```text
-[~] AWS                     Architecture & development
-[~] Infrastructure as Code  Terraform & containers
-[~] Backend engineering     APIs, databases & testing
-[~] Observability & FinOps  Reliability & cost awareness
-```
+**[Portfolio2026-Astro](https://github.com/Jose-Familia/Portfolio2026-Astro)**  
+Personal portfolio, technical projects and learning journey.  
+`Astro` · `TypeScript`
 
-<div align="center">
+**[DigitalWave-Creative-Agency](https://github.com/Jose-Familia/DigitalWave-Creative-Agency)**  
+Creative agency website and frontend development.  
+`Web` · `UI/UX`
 
-`EOF // Always learning. Always building.`
+#### 🔹 `connect` · git remote -v
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=58a6ff)](https://josefamilia.vercel.app/) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=58a6ff)](https://github.com/Jose-Familia)
+
+`$ git push origin main`  
+`Always learning. Always building.` ■
