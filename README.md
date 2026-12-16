@@ -24,7 +24,9 @@
 ### `05` / soundtrack
 
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3LdpJLn1Xit2ja1yZgswQ4"><img src="./assets/spotify-9754a8251eb3669f.svg" width="100%" alt="Spotify: CAMMINO PER MOSCOVA — Pucho, Mia"/></a>
+<a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF"><img src="./assets/spotify-b2236d09e6a08326.svg" width="100%" alt="Spotify: NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy"/></a>
+
+<sub>Last played: <a href="https://open.spotify.com/track/3iitoXTwzdtNdtvjlgoBJF">NON MI INNAMORERÓ - Brazilian Remix — Pucho, Gordinho Bolado, Mia, Cristy</a></sub>
 <!-- spotify-card:end -->
 
 
