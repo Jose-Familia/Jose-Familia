@@ -1,5 +1,6 @@
 import os, json, base64, urllib.request, urllib.parse, html
 from pathlib import Path
+from profile_cards import waka_card, spotify_card
 
 def request(url, headers, data=None):
     with urllib.request.urlopen(urllib.request.Request(url, headers=headers, data=data), timeout=30) as res:
@@ -17,11 +18,7 @@ key = os.getenv('WAKATIME_API_KEY', '').strip()
 if key:
     try:
         data = request('https://api.wakatime.com/api/v1/users/current/stats/last_7_days', {'Authorization':'Bearer '+key})['data']
-        lines = ['Last 7 days  /  '+data.get('human_readable_total','Unavailable')]
-        for lang in data.get('languages',[])[:5]:
-            n = round(lang.get('percent',0)/5)
-            lines.append(f"{lang['name'][:18]:18} {'█'*n}{'░'*(20-n)}  {lang.get('text','')}")
-        card('assets/wakatime.svg','WAKATIME / CODING ACTIVITY',lines,'#58a6ff')
+        waka_card(data)
     except Exception as e:
         print('WakaTime update failed:', type(e).__name__, getattr(e, 'code', ''))
         if getattr(e, 'code', None) == 401:
@@ -40,7 +37,7 @@ if client and secret and refresh:
         items = request('https://api.spotify.com/v1/me/player/recently-played?limit=1', {'Authorization':'Bearer '+token})['items']
         if items:
             track = items[0]['track']
-            card('assets/spotify.svg','SPOTIFY / LAST PLAYED',[track['name'][:80], ', '.join(a['name'] for a in track['artists'])[:80]],'#58a6ff')
+            spotify_card(track)
     except Exception as e:
         print('Spotify update failed:', type(e).__name__, getattr(e, 'code', ''))
         spotify_failed = True
