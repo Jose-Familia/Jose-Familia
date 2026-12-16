@@ -1,5 +1,5 @@
 """Public engineering dashboard. API responses are summarized, never logged with tokens."""
-import json, os, re, time, urllib.request, urllib.error
+import json, os, re, time, math, urllib.request, urllib.error
 from collections import Counter
 from datetime import datetime, timezone, timedelta
 from html import escape
@@ -44,7 +44,8 @@ def title(label, note=""):
 def small_project(p, info=None, ci="Not checked", release=""):
     key, repo, category, tags, description, demo = p
     info = info or {}
-    date = (info.get("pushed_at") or "")[:10] or "Not checked"
+    date = (info.get("last_commit_date") or info.get("pushed_at") or "")[:10] or "Not checked"
+    commit_label = ("Commit " + info["last_commit_sha"][:7]) if info.get("last_commit_sha") else "Updated"
     lang = info.get("language") or "Not reported"
     display = "DigitalWave" if key == "digitalwave" else repo
     lines = [
@@ -57,7 +58,7 @@ def small_project(p, info=None, ci="Not checked", release=""):
         txt(16, 76, description, 12, "#a8b3c2"),
         txt(16, 98, tags, 11, "#79c0ff"),
         rect(16, 109, 328, 1, "#25364a", 0),
-        txt(16, 129, f"Updated {date}", 11, MUTED),
+        txt(16, 129, f"{commit_label} · {date}", 11, MUTED),
         txt(344, 129, f"{lang}", 11, WHITE, 600, 'text-anchor="end"'),
         txt(16, 152, "CI: "+ci, 11, "#3fb950" if ci=="passing" else "#f2cc60" if ci=="failing" else MUTED),
         txt(344, 152, ("Release "+release[:15]) if release else ("★ "+str(info["stargazers_count"]) if "stargazers_count" in info else ""), 11, MUTED, 400, 'text-anchor="end"'),
@@ -89,6 +90,13 @@ def projects_and_languages():
                 release = github(base+"/releases/latest").get("tag_name", "")
             except Exception:
                 pass
+            try:
+                commits = github(base+"/commits?per_page=1")
+                if commits:
+                    info["last_commit_sha"] = commits[0]["sha"]
+                    info["last_commit_date"] = commits[0]["commit"]["committer"]["date"]
+            except Exception:
+                pass
             small_project(p, info, ci, release)
             try:
                 languages.update(github(base+"/languages"))
@@ -108,18 +116,23 @@ def projects_and_languages():
         remainder = total - sum(v for _, v in top)
         if remainder:
             top.append(("Other",remainder))
-        x = 24
+        radius = 73
+        circumference = 2 * math.pi * radius
+        body += '<circle cx="130" cy="145" r="73" fill="none" stroke="#1c2d42" stroke-width="25"/>'
+        offset = 0
         for i, (name, n) in enumerate(top):
-            width = 712*n/total
-            body += rect(x, 53, width, 13, ACCENTS[i], 0)
-            x += width
-        for i, (name,n) in enumerate(top):
-            y = 96+i*25
-            body += rect(24,y-10,9,9,ACCENTS[i],2)
-            body += txt(42,y,name,13)
+            length = circumference*n/total
+            body += f'<circle cx="130" cy="145" r="{radius}" fill="none" stroke="{ACCENTS[i]}" stroke-width="25" stroke-dasharray="{max(0,length-2):.3f} {circumference:.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 130 145)"/>'
+            offset += length
+        body += txt(130,140,f"{len(languages)}",27,WHITE,700,'text-anchor="middle"')
+        body += txt(130,160,"LANGUAGES",10,MUTED,600,'text-anchor="middle"')
+        for i,(name,n) in enumerate(top):
+            y=76+i*27
+            body += rect(266,y-10,10,10,ACCENTS[i],2)
+            body += txt(284,y,name,14)
             body += txt(735,y,f"{100*n/total:.1f}%",12,MUTED,600,'text-anchor="end"')
-        h = 112+len(top)*25
-        body += txt(24,h-15,"By source bytes · not coding time",11,MUTED)
+        h=268
+        body += txt(24,h-16,"Source bytes in selected repositories · not coding time",11,MUTED)
     else:
         h = 105
         body += txt(24,69,"No language data reported.",14)
@@ -144,7 +157,10 @@ def snake():
         x,y = 14+col*14,49+row*14
         body += f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{escape(color)}"><title>{escape(label)}</title></rect>'
     route = "M"+" L".join(f"{19.5+col*14},{54.5+row*14}" for col,row,*_ in cells)
-    body += '<g opacity=".92"><circle r="4.5" fill="#b3d8ff"><animateMotion dur="35s" repeatCount="indefinite" path="'+route+'"/></circle></g>'
+    for index in range(6, -1, -1):
+        radius = 4.4 if index == 0 else 4.1 - index*.25
+        fill = "#b3d8ff" if index == 0 else "#58a6ff"
+        body += f'<circle cx="0" cy="0" r="{radius}" fill="{fill}" opacity="{1-index*.10:.2f}"><animateMotion begin="{-index*.13}s" dur="35s" repeatCount="indefinite" path="{route}"/></circle>'
     body += txt(24,166,"Animated traversal of real contributions · no simulated activity",11,MUTED)
     svg("assets/snake.svg",180,body)
 
@@ -189,7 +205,7 @@ def infrastructure(integrations):
         color=MUTED if last is None else ("#3fb950" if last["ok"] else "#f2cc60")
         body+=txt(24,y,name,14,WHITE,600)
         body+=txt(735,y,status,12,color,600,'text-anchor="end"')
-        for k,v in enumerate(values[-40:]):
+        for k,v in enumerate(values[-30:]):
             body+=rect(24+k*13,y+10,10,10,"#238636" if v["ok"] else "#da3633",2)
         detail=f"{sum(v['ok'] for v in values)}/{len(values)} successful checks" if values else "No samples"
         if last and last.get("ms") is not None:
