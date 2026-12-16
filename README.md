@@ -23,29 +23,22 @@
 
 ### `05` / soundtrack
 
+<!-- spotify-card:start -->
 <a href="https://open.spotify.com/"><img src="./assets/spotify.svg" width="100%" alt="Spotify recently played"/></a>
+<!-- spotify-card:end -->
 
-<sub>[Spotify](https://open.spotify.com/) · Last played</sub>
+
 
 ### `06` / selected work
 
-**[IaC-project](https://github.com/Jose-Familia/IaC-project)**  
-Reproducible development environment with Terraform, Docker and Minikube.  
-`Terraform` · `Docker` · `Next.js`
-
-**[Registro_IoT_](https://github.com/Jose-Familia/Registro_IoT_)**  
-Cloud architecture proposal for an IoT student attendance system.  
-`AWS` · `IoT` · `MongoDB`
-
-**[Portfolio2026-Astro](https://github.com/Jose-Familia/Portfolio2026-Astro)**  
-Personal portfolio, technical projects and learning journey.  
-`Astro` · `TypeScript`
-
-**[DigitalWave-Creative-Agency](https://github.com/Jose-Familia/DigitalWave-Creative-Agency)**  
-Creative agency website and frontend development.  
-`Web` · `UI/UX`
-
-
+<p align="center">
+  <a href="https://github.com/Jose-Familia/IaC-project"><img src="./assets/project-iac.svg" width="49%" alt="IaC-project — infrastructure as code"/></a>
+  <a href="https://github.com/Jose-Familia/Registro_IoT_"><img src="./assets/project-iot.svg" width="49%" alt="Registro IoT — cloud architecture"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Jose-Familia/Portfolio2026-Astro"><img src="./assets/project-portfolio.svg" width="49%" alt="Portfolio2026-Astro — personal website"/></a>
+  <a href="https://github.com/Jose-Familia/DigitalWave-Creative-Agency"><img src="./assets/project-digitalwave.svg" width="49%" alt="DigitalWave — frontend development"/></a>
+</p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=58a6ff)](https://josefamilia.vercel.app/) &nbsp; [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=flat-square&logo=github&logoColor=58a6ff)](https://github.com/Jose-Familia)
 
