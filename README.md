@@ -64,7 +64,7 @@ Additional work: [DigitalWave](https://github.com/Jose-Familia/DigitalWave-Creat
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-684fb54bca739893.svg" width="49%" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
+<a href="https://open.spotify.com/track/47nD9EtDtUORYiLPDY4DeI"><img src="./assets/spotify-18d4cb330ccbf11f.svg" width="49%" alt="Spotify: La Travesia — Juan Luis Guerra 4.40"/></a>
 <!-- spotify-card:end -->
 </p>
 
