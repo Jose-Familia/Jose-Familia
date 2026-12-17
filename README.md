@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2Q9rXVj8oiRW4P0J8By3sY"><img src="./assets/spotify-bb763432b9cd1ebe.svg" width="49%" alt="Spotify: EN LA MISMA CIUDAD. — Alvaro Diaz, Jesse Baez"/></a>
+<a href="https://open.spotify.com/track/2t4RCWbICUqhPKVQeA7VPq"><img src="./assets/spotify-8df91fb41a4926ec.svg" width="49%" alt="Spotify: The First Time — Damiano David"/></a>
 <!-- spotify-card:end -->
 </p>
 
