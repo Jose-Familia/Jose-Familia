@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2t4RCWbICUqhPKVQeA7VPq"><img src="./assets/spotify-8df91fb41a4926ec.svg" width="49%" alt="Spotify: The First Time — Damiano David"/></a>
+<a href="https://open.spotify.com/track/6s8nHXTJVqFjXE4yVZPDHR"><img src="./assets/spotify-0924dc65199d5e22.svg" width="49%" alt="Spotify: Troublemaker (feat. Flo Rida) — Olly Murs, Flo Rida"/></a>
 <!-- spotify-card:end -->
 </p>
 
