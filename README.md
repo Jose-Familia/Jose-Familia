@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/6s8nHXTJVqFjXE4yVZPDHR"><img src="./assets/spotify-0924dc65199d5e22.svg" width="49%" alt="Spotify: Troublemaker (feat. Flo Rida) — Olly Murs, Flo Rida"/></a>
+<a href="https://open.spotify.com/track/6s8nHXTJVqFjXE4yVZPDHR"><img src="./assets/spotify-4ae9a88b61b11479.svg" width="49%" alt="Spotify: Troublemaker (feat. Flo Rida) — Olly Murs, Flo Rida"/></a>
 <!-- spotify-card:end -->
 </p>
 
