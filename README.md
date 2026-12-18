@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/7N3mR4WnEuq1MUQlxb6JWH"><img src="./assets/spotify-e9cbb9303f5ffb65.svg" width="49%" alt="Spotify: Muévelo — Kali Uchis"/></a>
+<a href="https://open.spotify.com/track/6Uj1ctrBOjOas8xZXGqKk4"><img src="./assets/spotify-079d9ea323f369bf.svg" width="49%" alt="Spotify: Woman — Doja Cat"/></a>
 <!-- spotify-card:end -->
 </p>
 
