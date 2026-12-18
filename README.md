@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/6Uj1ctrBOjOas8xZXGqKk4"><img src="./assets/spotify-079d9ea323f369bf.svg" width="49%" alt="Spotify: Woman — Doja Cat"/></a>
+<a href="https://open.spotify.com/track/1dwXWQRPamEngGsLjbNWNi"><img src="./assets/spotify-eeea7b83806b54b8.svg" width="49%" alt="Spotify: Criminal — Britney Spears"/></a>
 <!-- spotify-card:end -->
 </p>
 
