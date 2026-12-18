@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/44Xyja7xYPlVC6v2CeweSi"><img src="./assets/spotify-32b5fc68643b20cd.svg" width="49%" alt="Spotify: GOSSIP (feat. Tom Morello) — Måneskin, Tom Morello"/></a>
+<a href="https://open.spotify.com/track/7N3mR4WnEuq1MUQlxb6JWH"><img src="./assets/spotify-e9cbb9303f5ffb65.svg" width="49%" alt="Spotify: Muévelo — Kali Uchis"/></a>
 <!-- spotify-card:end -->
 </p>
 
