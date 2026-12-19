@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3GpbwCm3YxiWDvy29Uo3vP"><img src="./assets/spotify-46a937b99d5bfc85.svg" width="49%" alt="Spotify: Right Round — Flo Rida, Kesha"/></a>
+<a href="https://open.spotify.com/track/4dKjiGexAkNLgJHCx2qpSp"><img src="./assets/spotify-e745212f2f0a6cc1.svg" width="49%" alt="Spotify: Por Que Puedo — Masha"/></a>
 <!-- spotify-card:end -->
 </p>
 
