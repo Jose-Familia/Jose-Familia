@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/5liBzcsLwQcSdqrjOJXkWD"><img src="./assets/spotify-e36b9dde31fa6ae0.svg" width="49%" alt="Spotify: Ley Gitana — Yeik, Wichito, Krtz"/></a>
+<a href="https://open.spotify.com/track/19Y0LF5TziCORmpe5R2ekY"><img src="./assets/spotify-78e4d4562f90124c.svg" width="49%" alt="Spotify: La Tanguita Roja — Oro Solido"/></a>
 <!-- spotify-card:end -->
 </p>
 
