@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/0ccwMrlZONy5yXrirq7lTe"><img src="./assets/spotify-727a77b543a32d17.svg" width="49%" alt="Spotify: La Da Dee — Cody Simpson"/></a>
+<a href="https://open.spotify.com/track/1htAPpn6WuuvJol74pIhmp"><img src="./assets/spotify-321e3b020240709a.svg" width="49%" alt="Spotify: Chica — Little Loove, Isaac moises"/></a>
 <!-- spotify-card:end -->
 </p>
 
