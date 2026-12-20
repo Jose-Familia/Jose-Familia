@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/1htAPpn6WuuvJol74pIhmp"><img src="./assets/spotify-321e3b020240709a.svg" width="49%" alt="Spotify: Chica — Little Loove, Isaac moises"/></a>
+<a href="https://open.spotify.com/track/1daPFVPnbfG0JV9fA49jqk"><img src="./assets/spotify-4cc0def2ac9111fa.svg" width="49%" alt="Spotify: Malvada Se Cree — Young Clavel, TOLO DESAPARECELO, Desaparecelo Music"/></a>
 <!-- spotify-card:end -->
 </p>
 
