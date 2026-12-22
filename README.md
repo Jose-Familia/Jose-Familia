@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2x6iNna6wQexggFz8smJcB"><img src="./assets/spotify-7b30ddf901fc593e.svg" width="49%" alt="Spotify: Seventh Heaven — INOHA"/></a>
+<a href="https://open.spotify.com/track/1aDAWD2QuWQUMoadcrr2Ru"><img src="./assets/spotify-0b7f51ff90dec052.svg" width="49%" alt="Spotify: WASSUP — Young Miko"/></a>
 <!-- spotify-card:end -->
 </p>
 
