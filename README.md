@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2aqRWpP49Gux9UnTtMQBtu"><img src="./assets/spotify-d475e8ce18bb5219.svg" width="49%" alt="Spotify: X&#x27;CLUSIVO (REMIX) — Gonzy, SAIKO, Arcángel"/></a>
+<a href="https://open.spotify.com/track/3RlCfpdH6TND9D9Zx4MFPf"><img src="./assets/spotify-06e077268ca05031.svg" width="49%" alt="Spotify: Everybody Talks — Ax and the Hatchetmen"/></a>
 <!-- spotify-card:end -->
 </p>
 
