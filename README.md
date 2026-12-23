@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3RlCfpdH6TND9D9Zx4MFPf"><img src="./assets/spotify-06e077268ca05031.svg" width="49%" alt="Spotify: Everybody Talks — Ax and the Hatchetmen"/></a>
+<a href="https://open.spotify.com/track/7EkWXAI1wn8Ii883ecd9xr"><img src="./assets/spotify-f210bb3c04f64772.svg" width="49%" alt="Spotify: Freaks — Surf Curse"/></a>
 <!-- spotify-card:end -->
 </p>
 
