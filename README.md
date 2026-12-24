@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/7EkWXAI1wn8Ii883ecd9xr"><img src="./assets/spotify-f210bb3c04f64772.svg" width="49%" alt="Spotify: Freaks — Surf Curse"/></a>
+<a href="https://open.spotify.com/track/67969YBibJilw7POyLcPNC"><img src="./assets/spotify-094965ae312f630f.svg" width="49%" alt="Spotify: 23 — Randy Nota Loca, Ape Drums"/></a>
 <!-- spotify-card:end -->
 </p>
 
