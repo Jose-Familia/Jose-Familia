@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/1RBvBTwTJOzk58f2S2MYA8"><img src="./assets/spotify-fb708bcfa36462ea.svg" width="49%" alt="Spotify: Tempted to Touch - Reggaeton Remix — Rupee, Daddy Yankee"/></a>
+<a href="https://open.spotify.com/track/3wsHE9iypGYLWLe3nypsMe"><img src="./assets/spotify-10bf52c421641952.svg" width="49%" alt="Spotify: Pegao — Wisin &amp; Yandel"/></a>
 <!-- spotify-card:end -->
 </p>
 
