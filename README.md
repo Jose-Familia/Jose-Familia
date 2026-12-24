@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/67969YBibJilw7POyLcPNC"><img src="./assets/spotify-094965ae312f630f.svg" width="49%" alt="Spotify: 23 — Randy Nota Loca, Ape Drums"/></a>
+<a href="https://open.spotify.com/track/1RBvBTwTJOzk58f2S2MYA8"><img src="./assets/spotify-fb708bcfa36462ea.svg" width="49%" alt="Spotify: Tempted to Touch - Reggaeton Remix — Rupee, Daddy Yankee"/></a>
 <!-- spotify-card:end -->
 </p>
 
