@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/4Y2uEMxni1MDrcJBDSWULX"><img src="./assets/spotify-e3d887bd5345c92f.svg" width="49%" alt="Spotify: Summer — Good Kid"/></a>
+<a href="https://open.spotify.com/track/7vPsviPvbWsFd9VuftF5JT"><img src="./assets/spotify-9ee5873299ad2ca5.svg" width="49%" alt="Spotify: M U S A E L E V Á — Omar Courtz"/></a>
 <!-- spotify-card:end -->
 </p>
 
