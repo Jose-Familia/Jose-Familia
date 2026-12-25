@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/3wsHE9iypGYLWLe3nypsMe"><img src="./assets/spotify-10bf52c421641952.svg" width="49%" alt="Spotify: Pegao — Wisin &amp; Yandel"/></a>
+<a href="https://open.spotify.com/track/4Y2uEMxni1MDrcJBDSWULX"><img src="./assets/spotify-e3d887bd5345c92f.svg" width="49%" alt="Spotify: Summer — Good Kid"/></a>
 <!-- spotify-card:end -->
 </p>
 
