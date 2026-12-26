@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/7CMj1OOS1ho4CPEQTFKzcN"><img src="./assets/spotify-b14cc7126e5cb8c9.svg" width="49%" alt="Spotify: QLOO* — Young Cister, Kreamly"/></a>
+<a href="https://open.spotify.com/track/2339UOI2SU3L1nJtUnx0GF"><img src="./assets/spotify-df094ef450eaf6f2.svg" width="49%" alt="Spotify: Corazón — Danny Ocean"/></a>
 <!-- spotify-card:end -->
 </p>
 
