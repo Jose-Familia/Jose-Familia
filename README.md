@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM"><img src="./assets/spotify-490d85e1903e3166.svg" width="49%" alt="Spotify: Dracula (with JENNIE) — Tame Impala, JENNIE"/></a>
+<a href="https://open.spotify.com/track/4OyzSXRSadNQt5EMwASdap"><img src="./assets/spotify-67cace1882668f1d.svg" width="49%" alt="Spotify: Todo Cambió — Camila"/></a>
 <!-- spotify-card:end -->
 </p>
 
