@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/199Ac13O1rIN4zhLl8z8Az"><img src="./assets/spotify-3446df1d7851c8eb.svg" width="49%" alt="Spotify: Impacto - Remix — Daddy Yankee, Fergie"/></a>
+<a href="https://open.spotify.com/track/5yvVYFDUpbnjcnRBgjwTzM"><img src="./assets/spotify-490d85e1903e3166.svg" width="49%" alt="Spotify: Dracula (with JENNIE) — Tame Impala, JENNIE"/></a>
 <!-- spotify-card:end -->
 </p>
 
