@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2339UOI2SU3L1nJtUnx0GF"><img src="./assets/spotify-df094ef450eaf6f2.svg" width="49%" alt="Spotify: Corazón — Danny Ocean"/></a>
+<a href="https://open.spotify.com/track/5dgREmLlxVJn6h8U0CofEo"><img src="./assets/spotify-c0d235bc959334e2.svg" width="49%" alt="Spotify: De Lejitos - Remix — Jay Wheeler, Omar Courtz"/></a>
 <!-- spotify-card:end -->
 </p>
 
