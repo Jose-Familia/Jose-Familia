@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/5dgREmLlxVJn6h8U0CofEo"><img src="./assets/spotify-c0d235bc959334e2.svg" width="49%" alt="Spotify: De Lejitos - Remix — Jay Wheeler, Omar Courtz"/></a>
+<a href="https://open.spotify.com/track/199Ac13O1rIN4zhLl8z8Az"><img src="./assets/spotify-3446df1d7851c8eb.svg" width="49%" alt="Spotify: Impacto - Remix — Daddy Yankee, Fergie"/></a>
 <!-- spotify-card:end -->
 </p>
 
