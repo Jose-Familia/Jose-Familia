@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/1Ok4aiD2OUO6AyhrlvF98b"><img src="./assets/spotify-d10c56587ded8d8c.svg" width="49%" alt="Spotify: Corrupta — Rvfv"/></a>
+<a href="https://open.spotify.com/track/3e8Riw1PxURxWWkePQ2cz8"><img src="./assets/spotify-063c00145093af63.svg" width="49%" alt="Spotify: Cinnamon (feat. Albert Hammond Jr) — Damiano David, Albert Hammond Jr"/></a>
 <!-- spotify-card:end -->
 </p>
 
