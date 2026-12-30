@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/6iWg7wVBXWwQYlVqp4UKPh"><img src="./assets/spotify-dc0072e313dcd2ba.svg" width="49%" alt="Spotify: BnB — Young Miko, Clarent"/></a>
+<a href="https://open.spotify.com/track/3j1lvwbdfj3xflDnQazc8n"><img src="./assets/spotify-d6619426a3934162.svg" width="49%" alt="Spotify: Alicia — Lorien Testard, Alice Duport-Percier"/></a>
 <!-- spotify-card:end -->
 </p>
 
