@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4"><img src="./assets/spotify-c5ff436f0f96051c.svg" width="49%" alt="Spotify: Te Imagino — Myke Towers"/></a>
+<a href="https://open.spotify.com/track/6iWg7wVBXWwQYlVqp4UKPh"><img src="./assets/spotify-dc0072e313dcd2ba.svg" width="49%" alt="Spotify: BnB — Young Miko, Clarent"/></a>
 <!-- spotify-card:end -->
 </p>
 
