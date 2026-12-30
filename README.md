@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/7rRBqdtz4bNvall3tODLWU"><img src="./assets/spotify-08b5109913780bce.svg" width="49%" alt="Spotify: 23 (with Ape Drums) — Randy Nota Loca, Ape Drums"/></a>
+<a href="https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4"><img src="./assets/spotify-c5ff436f0f96051c.svg" width="49%" alt="Spotify: Te Imagino — Myke Towers"/></a>
 <!-- spotify-card:end -->
 </p>
 
