@@ -64,7 +64,7 @@ Additional work: [![DigitalWave](./assets/link-digitalwave.svg)](https://github.
 <p align="center">
   <a href="ENGINEERING-DASHBOARD.md"><img src="./assets/wakatime-compact.svg" width="49%" alt="Weekly coding time and daily average"/></a>
 <!-- spotify-card:start -->
-<a href="https://open.spotify.com/track/1t3FVvjWVqvOI59M7CzqOi"><img src="./assets/spotify-06c89842bfd72f56.svg" width="49%" alt="Spotify: QUE LOUCURA - Remix — DJ EXE, CACAU CHUU, Luísa Sonza, Ryan Castro"/></a>
+<a href="https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr"><img src="./assets/spotify-3161be68b216f5b4.svg" width="49%" alt="Spotify: BbY WOW — KAROL G, Judeline, rusowsky"/></a>
 <!-- spotify-card:end -->
 </p>
 
